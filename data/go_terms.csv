@@ -1,0 +1,1320 @@
+transcript_id,go_id,go_term,go_class
+CcaTr_000001,GO:0005634,nucleus,CC
+CcaTr_000001,GO:0020037,heme binding,MF
+CcaTr_000001,GO:0009058,biosynthetic process,BP
+CcaTr_000001,GO:0009507,chloroplast,CC
+CcaTr_000001,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000002,GO:0009414,response to water deprivation,BP
+CcaTr_000002,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000003,GO:0016747,acyltransferase activity,MF
+CcaTr_000003,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000004,GO:0055114,oxidation-reduction process,BP
+CcaTr_000004,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000004,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000005,GO:0009058,biosynthetic process,BP
+CcaTr_000005,GO:0003824,catalytic activity,MF
+CcaTr_000005,GO:0006950,response to stress,BP
+CcaTr_000006,GO:0016747,acyltransferase activity,MF
+CcaTr_000006,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000006,GO:0005524,ATP binding,MF
+CcaTr_000006,GO:0016020,membrane,CC
+CcaTr_000006,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000007,GO:0005524,ATP binding,MF
+CcaTr_000007,GO:0016747,acyltransferase activity,MF
+CcaTr_000007,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000008,GO:0006950,response to stress,BP
+CcaTr_000008,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000008,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000009,GO:0005634,nucleus,CC
+CcaTr_000009,GO:0005737,cytoplasm,CC
+CcaTr_000010,GO:0005634,nucleus,CC
+CcaTr_000010,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000011,GO:0000287,magnesium ion binding,MF
+CcaTr_000011,GO:0055114,oxidation-reduction process,BP
+CcaTr_000011,GO:0006950,response to stress,BP
+CcaTr_000012,GO:0016747,acyltransferase activity,MF
+CcaTr_000013,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000013,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000013,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000013,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000013,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000014,GO:0009414,response to water deprivation,BP
+CcaTr_000015,GO:0003824,catalytic activity,MF
+CcaTr_000015,GO:0055114,oxidation-reduction process,BP
+CcaTr_000015,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000015,GO:0009058,biosynthetic process,BP
+CcaTr_000016,GO:0009414,response to water deprivation,BP
+CcaTr_000016,GO:0005524,ATP binding,MF
+CcaTr_000016,GO:0010333,terpene synthase activity,MF
+CcaTr_000016,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000016,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000017,GO:0005524,ATP binding,MF
+CcaTr_000017,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000017,GO:0016747,acyltransferase activity,MF
+CcaTr_000017,GO:0003824,catalytic activity,MF
+CcaTr_000018,GO:0005634,nucleus,CC
+CcaTr_000018,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000019,GO:0009414,response to water deprivation,BP
+CcaTr_000019,GO:0009507,chloroplast,CC
+CcaTr_000019,GO:0016020,membrane,CC
+CcaTr_000019,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000020,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000020,GO:0003824,catalytic activity,MF
+CcaTr_000021,GO:0005634,nucleus,CC
+CcaTr_000021,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000022,GO:0005737,cytoplasm,CC
+CcaTr_000022,GO:0010333,terpene synthase activity,MF
+CcaTr_000023,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000023,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000023,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000024,GO:0003824,catalytic activity,MF
+CcaTr_000024,GO:0000287,magnesium ion binding,MF
+CcaTr_000024,GO:0005737,cytoplasm,CC
+CcaTr_000024,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000024,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000025,GO:0005524,ATP binding,MF
+CcaTr_000025,GO:0009414,response to water deprivation,BP
+CcaTr_000025,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000026,GO:0009414,response to water deprivation,BP
+CcaTr_000026,GO:0009058,biosynthetic process,BP
+CcaTr_000026,GO:0005524,ATP binding,MF
+CcaTr_000026,GO:0016020,membrane,CC
+CcaTr_000026,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000027,GO:0005634,nucleus,CC
+CcaTr_000028,GO:0016020,membrane,CC
+CcaTr_000028,GO:0006950,response to stress,BP
+CcaTr_000028,GO:0005524,ATP binding,MF
+CcaTr_000028,GO:0009507,chloroplast,CC
+CcaTr_000028,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000029,GO:0005737,cytoplasm,CC
+CcaTr_000030,GO:0003824,catalytic activity,MF
+CcaTr_000030,GO:0009414,response to water deprivation,BP
+CcaTr_000030,GO:0000287,magnesium ion binding,MF
+CcaTr_000030,GO:0006950,response to stress,BP
+CcaTr_000031,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000031,GO:0003824,catalytic activity,MF
+CcaTr_000031,GO:0005737,cytoplasm,CC
+CcaTr_000031,GO:0010333,terpene synthase activity,MF
+CcaTr_000031,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000032,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000032,GO:0055114,oxidation-reduction process,BP
+CcaTr_000032,GO:0009507,chloroplast,CC
+CcaTr_000032,GO:0020037,heme binding,MF
+CcaTr_000033,GO:0009058,biosynthetic process,BP
+CcaTr_000033,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000033,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000034,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000034,GO:0005524,ATP binding,MF
+CcaTr_000034,GO:0010333,terpene synthase activity,MF
+CcaTr_000034,GO:0009058,biosynthetic process,BP
+CcaTr_000034,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000035,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000035,GO:0005524,ATP binding,MF
+CcaTr_000035,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000035,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000036,GO:0016747,acyltransferase activity,MF
+CcaTr_000036,GO:0009058,biosynthetic process,BP
+CcaTr_000036,GO:0020037,heme binding,MF
+CcaTr_000036,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000036,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000037,GO:0005737,cytoplasm,CC
+CcaTr_000037,GO:0009507,chloroplast,CC
+CcaTr_000037,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000037,GO:0005634,nucleus,CC
+CcaTr_000038,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000038,GO:0000287,magnesium ion binding,MF
+CcaTr_000038,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000038,GO:0009414,response to water deprivation,BP
+CcaTr_000039,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000039,GO:0005634,nucleus,CC
+CcaTr_000039,GO:0000287,magnesium ion binding,MF
+CcaTr_000039,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000040,GO:0009507,chloroplast,CC
+CcaTr_000040,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000041,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000041,GO:0009507,chloroplast,CC
+CcaTr_000041,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000042,GO:0006950,response to stress,BP
+CcaTr_000042,GO:0016747,acyltransferase activity,MF
+CcaTr_000043,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000043,GO:0016747,acyltransferase activity,MF
+CcaTr_000043,GO:0009414,response to water deprivation,BP
+CcaTr_000043,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000044,GO:0010333,terpene synthase activity,MF
+CcaTr_000045,GO:0055114,oxidation-reduction process,BP
+CcaTr_000045,GO:0016020,membrane,CC
+CcaTr_000045,GO:0009507,chloroplast,CC
+CcaTr_000045,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000046,GO:0009058,biosynthetic process,BP
+CcaTr_000046,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000046,GO:0009414,response to water deprivation,BP
+CcaTr_000046,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000046,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000047,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000047,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000048,GO:0009414,response to water deprivation,BP
+CcaTr_000048,GO:0016020,membrane,CC
+CcaTr_000048,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000049,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000050,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000050,GO:0005634,nucleus,CC
+CcaTr_000050,GO:0005737,cytoplasm,CC
+CcaTr_000050,GO:0006950,response to stress,BP
+CcaTr_000051,GO:0009058,biosynthetic process,BP
+CcaTr_000051,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000052,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000052,GO:0055114,oxidation-reduction process,BP
+CcaTr_000052,GO:0005737,cytoplasm,CC
+CcaTr_000052,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000053,GO:0055114,oxidation-reduction process,BP
+CcaTr_000053,GO:0006950,response to stress,BP
+CcaTr_000053,GO:0005737,cytoplasm,CC
+CcaTr_000054,GO:0005737,cytoplasm,CC
+CcaTr_000054,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000054,GO:0006950,response to stress,BP
+CcaTr_000054,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000054,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000055,GO:0000287,magnesium ion binding,MF
+CcaTr_000055,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000055,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000055,GO:0005634,nucleus,CC
+CcaTr_000056,GO:0006950,response to stress,BP
+CcaTr_000056,GO:0009507,chloroplast,CC
+CcaTr_000057,GO:0055114,oxidation-reduction process,BP
+CcaTr_000057,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000058,GO:0000287,magnesium ion binding,MF
+CcaTr_000059,GO:0005634,nucleus,CC
+CcaTr_000059,GO:0006950,response to stress,BP
+CcaTr_000059,GO:0003824,catalytic activity,MF
+CcaTr_000060,GO:0016020,membrane,CC
+CcaTr_000060,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000060,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000061,GO:0006950,response to stress,BP
+CcaTr_000061,GO:0009058,biosynthetic process,BP
+CcaTr_000061,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000061,GO:0005634,nucleus,CC
+CcaTr_000062,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000062,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000063,GO:0009507,chloroplast,CC
+CcaTr_000063,GO:0006950,response to stress,BP
+CcaTr_000063,GO:0000287,magnesium ion binding,MF
+CcaTr_000063,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000064,GO:0010333,terpene synthase activity,MF
+CcaTr_000064,GO:0005737,cytoplasm,CC
+CcaTr_000064,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000065,GO:0009414,response to water deprivation,BP
+CcaTr_000065,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000066,GO:0016747,acyltransferase activity,MF
+CcaTr_000067,GO:0003824,catalytic activity,MF
+CcaTr_000067,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000067,GO:0016020,membrane,CC
+CcaTr_000068,GO:0003824,catalytic activity,MF
+CcaTr_000068,GO:0000287,magnesium ion binding,MF
+CcaTr_000068,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000069,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000069,GO:0055114,oxidation-reduction process,BP
+CcaTr_000069,GO:0000287,magnesium ion binding,MF
+CcaTr_000069,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000070,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000070,GO:0005737,cytoplasm,CC
+CcaTr_000070,GO:0005634,nucleus,CC
+CcaTr_000071,GO:0016747,acyltransferase activity,MF
+CcaTr_000071,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000071,GO:0005634,nucleus,CC
+CcaTr_000071,GO:0010333,terpene synthase activity,MF
+CcaTr_000072,GO:0055114,oxidation-reduction process,BP
+CcaTr_000072,GO:0000287,magnesium ion binding,MF
+CcaTr_000072,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000073,GO:0006950,response to stress,BP
+CcaTr_000073,GO:0009058,biosynthetic process,BP
+CcaTr_000073,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000074,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000074,GO:0005524,ATP binding,MF
+CcaTr_000074,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000075,GO:0016747,acyltransferase activity,MF
+CcaTr_000076,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000076,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000076,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000076,GO:0020037,heme binding,MF
+CcaTr_000076,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000077,GO:0005524,ATP binding,MF
+CcaTr_000077,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000077,GO:0006950,response to stress,BP
+CcaTr_000078,GO:0016747,acyltransferase activity,MF
+CcaTr_000078,GO:0000287,magnesium ion binding,MF
+CcaTr_000078,GO:0010333,terpene synthase activity,MF
+CcaTr_000079,GO:0055114,oxidation-reduction process,BP
+CcaTr_000079,GO:0009507,chloroplast,CC
+CcaTr_000079,GO:0020037,heme binding,MF
+CcaTr_000080,GO:0009507,chloroplast,CC
+CcaTr_000080,GO:0016747,acyltransferase activity,MF
+CcaTr_000080,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000080,GO:0000287,magnesium ion binding,MF
+CcaTr_000081,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000081,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000082,GO:0020037,heme binding,MF
+CcaTr_000082,GO:0000287,magnesium ion binding,MF
+CcaTr_000082,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000082,GO:0010333,terpene synthase activity,MF
+CcaTr_000083,GO:0016020,membrane,CC
+CcaTr_000083,GO:0009414,response to water deprivation,BP
+CcaTr_000083,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000084,GO:0003824,catalytic activity,MF
+CcaTr_000084,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000084,GO:0016747,acyltransferase activity,MF
+CcaTr_000085,GO:0010333,terpene synthase activity,MF
+CcaTr_000085,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000085,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000086,GO:0005634,nucleus,CC
+CcaTr_000086,GO:0020037,heme binding,MF
+CcaTr_000086,GO:0000287,magnesium ion binding,MF
+CcaTr_000086,GO:0016747,acyltransferase activity,MF
+CcaTr_000087,GO:0009507,chloroplast,CC
+CcaTr_000087,GO:0000287,magnesium ion binding,MF
+CcaTr_000087,GO:0016020,membrane,CC
+CcaTr_000088,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000088,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000089,GO:0005634,nucleus,CC
+CcaTr_000089,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000089,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000090,GO:0006950,response to stress,BP
+CcaTr_000090,GO:0009414,response to water deprivation,BP
+CcaTr_000090,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000090,GO:0020037,heme binding,MF
+CcaTr_000090,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000091,GO:0016747,acyltransferase activity,MF
+CcaTr_000091,GO:0005634,nucleus,CC
+CcaTr_000092,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000092,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000092,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000093,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000093,GO:0005737,cytoplasm,CC
+CcaTr_000093,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000094,GO:0005737,cytoplasm,CC
+CcaTr_000094,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000094,GO:0016747,acyltransferase activity,MF
+CcaTr_000094,GO:0009507,chloroplast,CC
+CcaTr_000095,GO:0006950,response to stress,BP
+CcaTr_000095,GO:0003824,catalytic activity,MF
+CcaTr_000096,GO:0010333,terpene synthase activity,MF
+CcaTr_000096,GO:0009414,response to water deprivation,BP
+CcaTr_000096,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000097,GO:0005737,cytoplasm,CC
+CcaTr_000098,GO:0010333,terpene synthase activity,MF
+CcaTr_000098,GO:0016747,acyltransferase activity,MF
+CcaTr_000099,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000099,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000100,GO:0055114,oxidation-reduction process,BP
+CcaTr_000100,GO:0005737,cytoplasm,CC
+CcaTr_000100,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000100,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000101,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000101,GO:0009507,chloroplast,CC
+CcaTr_000101,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000101,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000102,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000102,GO:0003824,catalytic activity,MF
+CcaTr_000102,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000102,GO:0005524,ATP binding,MF
+CcaTr_000103,GO:0009058,biosynthetic process,BP
+CcaTr_000104,GO:0009058,biosynthetic process,BP
+CcaTr_000104,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000104,GO:0005737,cytoplasm,CC
+CcaTr_000104,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000105,GO:0000287,magnesium ion binding,MF
+CcaTr_000105,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000105,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000105,GO:0005634,nucleus,CC
+CcaTr_000106,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000106,GO:0016747,acyltransferase activity,MF
+CcaTr_000106,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000107,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000107,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000107,GO:0020037,heme binding,MF
+CcaTr_000108,GO:0016020,membrane,CC
+CcaTr_000108,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000108,GO:0010333,terpene synthase activity,MF
+CcaTr_000108,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000109,GO:0005634,nucleus,CC
+CcaTr_000109,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000110,GO:0009414,response to water deprivation,BP
+CcaTr_000110,GO:0009058,biosynthetic process,BP
+CcaTr_000110,GO:0009507,chloroplast,CC
+CcaTr_000111,GO:0009507,chloroplast,CC
+CcaTr_000111,GO:0010333,terpene synthase activity,MF
+CcaTr_000111,GO:0055114,oxidation-reduction process,BP
+CcaTr_000111,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000112,GO:0009507,chloroplast,CC
+CcaTr_000112,GO:0010333,terpene synthase activity,MF
+CcaTr_000112,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000113,GO:0006950,response to stress,BP
+CcaTr_000113,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000113,GO:0009058,biosynthetic process,BP
+CcaTr_000114,GO:0009058,biosynthetic process,BP
+CcaTr_000114,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000115,GO:0009507,chloroplast,CC
+CcaTr_000115,GO:0009414,response to water deprivation,BP
+CcaTr_000115,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000115,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000116,GO:0006950,response to stress,BP
+CcaTr_000116,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000117,GO:0016747,acyltransferase activity,MF
+CcaTr_000117,GO:0005634,nucleus,CC
+CcaTr_000117,GO:0010333,terpene synthase activity,MF
+CcaTr_000117,GO:0009058,biosynthetic process,BP
+CcaTr_000117,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000118,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000118,GO:0009507,chloroplast,CC
+CcaTr_000118,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000119,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000120,GO:0020037,heme binding,MF
+CcaTr_000120,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000120,GO:0010333,terpene synthase activity,MF
+CcaTr_000120,GO:0000287,magnesium ion binding,MF
+CcaTr_000120,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000121,GO:0005634,nucleus,CC
+CcaTr_000121,GO:0000287,magnesium ion binding,MF
+CcaTr_000121,GO:0020037,heme binding,MF
+CcaTr_000121,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000122,GO:0005634,nucleus,CC
+CcaTr_000122,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000123,GO:0005524,ATP binding,MF
+CcaTr_000124,GO:0005634,nucleus,CC
+CcaTr_000124,GO:0003824,catalytic activity,MF
+CcaTr_000124,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000124,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000125,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000125,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000126,GO:0003824,catalytic activity,MF
+CcaTr_000126,GO:0006950,response to stress,BP
+CcaTr_000126,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000127,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000127,GO:0010333,terpene synthase activity,MF
+CcaTr_000127,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000128,GO:0003824,catalytic activity,MF
+CcaTr_000128,GO:0010333,terpene synthase activity,MF
+CcaTr_000128,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000129,GO:0005634,nucleus,CC
+CcaTr_000130,GO:0009507,chloroplast,CC
+CcaTr_000130,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000130,GO:0010333,terpene synthase activity,MF
+CcaTr_000130,GO:0009414,response to water deprivation,BP
+CcaTr_000130,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000131,GO:0005737,cytoplasm,CC
+CcaTr_000132,GO:0020037,heme binding,MF
+CcaTr_000132,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000133,GO:0003824,catalytic activity,MF
+CcaTr_000133,GO:0009058,biosynthetic process,BP
+CcaTr_000133,GO:0016747,acyltransferase activity,MF
+CcaTr_000133,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000134,GO:0020037,heme binding,MF
+CcaTr_000134,GO:0005524,ATP binding,MF
+CcaTr_000134,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000134,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000135,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000135,GO:0055114,oxidation-reduction process,BP
+CcaTr_000135,GO:0003824,catalytic activity,MF
+CcaTr_000136,GO:0010333,terpene synthase activity,MF
+CcaTr_000136,GO:0009414,response to water deprivation,BP
+CcaTr_000137,GO:0005524,ATP binding,MF
+CcaTr_000137,GO:0005634,nucleus,CC
+CcaTr_000137,GO:0016020,membrane,CC
+CcaTr_000137,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000138,GO:0009058,biosynthetic process,BP
+CcaTr_000138,GO:0000287,magnesium ion binding,MF
+CcaTr_000139,GO:0005634,nucleus,CC
+CcaTr_000139,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000140,GO:0005524,ATP binding,MF
+CcaTr_000140,GO:0009507,chloroplast,CC
+CcaTr_000140,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000140,GO:0000287,magnesium ion binding,MF
+CcaTr_000141,GO:0005524,ATP binding,MF
+CcaTr_000142,GO:0005524,ATP binding,MF
+CcaTr_000142,GO:0009414,response to water deprivation,BP
+CcaTr_000142,GO:0020037,heme binding,MF
+CcaTr_000143,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000143,GO:0006950,response to stress,BP
+CcaTr_000144,GO:0009414,response to water deprivation,BP
+CcaTr_000144,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000145,GO:0005524,ATP binding,MF
+CcaTr_000145,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000145,GO:0003824,catalytic activity,MF
+CcaTr_000146,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000147,GO:0000287,magnesium ion binding,MF
+CcaTr_000147,GO:0009414,response to water deprivation,BP
+CcaTr_000147,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000148,GO:0005634,nucleus,CC
+CcaTr_000149,GO:0055114,oxidation-reduction process,BP
+CcaTr_000149,GO:0006950,response to stress,BP
+CcaTr_000149,GO:0000287,magnesium ion binding,MF
+CcaTr_000150,GO:0016747,acyltransferase activity,MF
+CcaTr_000150,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000150,GO:0009414,response to water deprivation,BP
+CcaTr_000150,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000151,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000151,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000151,GO:0016747,acyltransferase activity,MF
+CcaTr_000151,GO:0006950,response to stress,BP
+CcaTr_000152,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000153,GO:0003824,catalytic activity,MF
+CcaTr_000153,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000153,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000153,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000154,GO:0055114,oxidation-reduction process,BP
+CcaTr_000154,GO:0005524,ATP binding,MF
+CcaTr_000155,GO:0020037,heme binding,MF
+CcaTr_000155,GO:0016020,membrane,CC
+CcaTr_000156,GO:0005634,nucleus,CC
+CcaTr_000156,GO:0009507,chloroplast,CC
+CcaTr_000156,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000157,GO:0000287,magnesium ion binding,MF
+CcaTr_000157,GO:0055114,oxidation-reduction process,BP
+CcaTr_000157,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000158,GO:0009414,response to water deprivation,BP
+CcaTr_000159,GO:0016020,membrane,CC
+CcaTr_000159,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000160,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000160,GO:0020037,heme binding,MF
+CcaTr_000160,GO:0003824,catalytic activity,MF
+CcaTr_000161,GO:0020037,heme binding,MF
+CcaTr_000161,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000161,GO:0009058,biosynthetic process,BP
+CcaTr_000161,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000162,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000162,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000162,GO:0016020,membrane,CC
+CcaTr_000163,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000164,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000164,GO:0009414,response to water deprivation,BP
+CcaTr_000164,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000164,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000165,GO:0010333,terpene synthase activity,MF
+CcaTr_000165,GO:0009058,biosynthetic process,BP
+CcaTr_000165,GO:0009414,response to water deprivation,BP
+CcaTr_000165,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000166,GO:0005524,ATP binding,MF
+CcaTr_000166,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000166,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000167,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000167,GO:0010333,terpene synthase activity,MF
+CcaTr_000167,GO:0003824,catalytic activity,MF
+CcaTr_000167,GO:0005634,nucleus,CC
+CcaTr_000168,GO:0003824,catalytic activity,MF
+CcaTr_000169,GO:0005524,ATP binding,MF
+CcaTr_000169,GO:0016020,membrane,CC
+CcaTr_000169,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000169,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000170,GO:0009414,response to water deprivation,BP
+CcaTr_000170,GO:0005634,nucleus,CC
+CcaTr_000170,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000171,GO:0009058,biosynthetic process,BP
+CcaTr_000171,GO:0009507,chloroplast,CC
+CcaTr_000171,GO:0020037,heme binding,MF
+CcaTr_000171,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000172,GO:0003824,catalytic activity,MF
+CcaTr_000172,GO:0016747,acyltransferase activity,MF
+CcaTr_000172,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000172,GO:0009414,response to water deprivation,BP
+CcaTr_000172,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000173,GO:0009058,biosynthetic process,BP
+CcaTr_000173,GO:0005634,nucleus,CC
+CcaTr_000173,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000174,GO:0010333,terpene synthase activity,MF
+CcaTr_000174,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000174,GO:0009058,biosynthetic process,BP
+CcaTr_000174,GO:0005634,nucleus,CC
+CcaTr_000174,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000175,GO:0016020,membrane,CC
+CcaTr_000175,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000176,GO:0009507,chloroplast,CC
+CcaTr_000176,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000176,GO:0003824,catalytic activity,MF
+CcaTr_000177,GO:0003824,catalytic activity,MF
+CcaTr_000178,GO:0009414,response to water deprivation,BP
+CcaTr_000178,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000179,GO:0005737,cytoplasm,CC
+CcaTr_000180,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000180,GO:0010333,terpene synthase activity,MF
+CcaTr_000180,GO:0016747,acyltransferase activity,MF
+CcaTr_000180,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000181,GO:0020037,heme binding,MF
+CcaTr_000181,GO:0009414,response to water deprivation,BP
+CcaTr_000181,GO:0003824,catalytic activity,MF
+CcaTr_000181,GO:0005634,nucleus,CC
+CcaTr_000181,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000182,GO:0016020,membrane,CC
+CcaTr_000182,GO:0009414,response to water deprivation,BP
+CcaTr_000182,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000183,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000184,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000184,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000185,GO:0005524,ATP binding,MF
+CcaTr_000185,GO:0009507,chloroplast,CC
+CcaTr_000185,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000185,GO:0009058,biosynthetic process,BP
+CcaTr_000186,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000186,GO:0009507,chloroplast,CC
+CcaTr_000186,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000186,GO:0016747,acyltransferase activity,MF
+CcaTr_000187,GO:0009414,response to water deprivation,BP
+CcaTr_000187,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000187,GO:0005737,cytoplasm,CC
+CcaTr_000187,GO:0055114,oxidation-reduction process,BP
+CcaTr_000188,GO:0000287,magnesium ion binding,MF
+CcaTr_000188,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000189,GO:0005737,cytoplasm,CC
+CcaTr_000190,GO:0010333,terpene synthase activity,MF
+CcaTr_000190,GO:0005634,nucleus,CC
+CcaTr_000191,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000191,GO:0009058,biosynthetic process,BP
+CcaTr_000191,GO:0005737,cytoplasm,CC
+CcaTr_000191,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000192,GO:0016747,acyltransferase activity,MF
+CcaTr_000193,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000193,GO:0005737,cytoplasm,CC
+CcaTr_000194,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000194,GO:0006950,response to stress,BP
+CcaTr_000194,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000195,GO:0006950,response to stress,BP
+CcaTr_000195,GO:0003824,catalytic activity,MF
+CcaTr_000195,GO:0009414,response to water deprivation,BP
+CcaTr_000196,GO:0009507,chloroplast,CC
+CcaTr_000196,GO:0009414,response to water deprivation,BP
+CcaTr_000197,GO:0006950,response to stress,BP
+CcaTr_000197,GO:0016747,acyltransferase activity,MF
+CcaTr_000197,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000198,GO:0016020,membrane,CC
+CcaTr_000198,GO:0000287,magnesium ion binding,MF
+CcaTr_000198,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000198,GO:0003824,catalytic activity,MF
+CcaTr_000198,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000199,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000199,GO:0055114,oxidation-reduction process,BP
+CcaTr_000199,GO:0005737,cytoplasm,CC
+CcaTr_000199,GO:0010333,terpene synthase activity,MF
+CcaTr_000199,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000200,GO:0016747,acyltransferase activity,MF
+CcaTr_000200,GO:0006950,response to stress,BP
+CcaTr_000201,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000201,GO:0020037,heme binding,MF
+CcaTr_000201,GO:0055114,oxidation-reduction process,BP
+CcaTr_000201,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000202,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000202,GO:0020037,heme binding,MF
+CcaTr_000202,GO:0010333,terpene synthase activity,MF
+CcaTr_000202,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000203,GO:0010333,terpene synthase activity,MF
+CcaTr_000203,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000203,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000204,GO:0009507,chloroplast,CC
+CcaTr_000204,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000205,GO:0020037,heme binding,MF
+CcaTr_000205,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000205,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000206,GO:0010333,terpene synthase activity,MF
+CcaTr_000206,GO:0005634,nucleus,CC
+CcaTr_000207,GO:0016020,membrane,CC
+CcaTr_000207,GO:0055114,oxidation-reduction process,BP
+CcaTr_000208,GO:0020037,heme binding,MF
+CcaTr_000208,GO:0005634,nucleus,CC
+CcaTr_000208,GO:0009414,response to water deprivation,BP
+CcaTr_000209,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000210,GO:0016747,acyltransferase activity,MF
+CcaTr_000210,GO:0005634,nucleus,CC
+CcaTr_000211,GO:0003824,catalytic activity,MF
+CcaTr_000211,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000211,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000212,GO:0016747,acyltransferase activity,MF
+CcaTr_000212,GO:0009414,response to water deprivation,BP
+CcaTr_000213,GO:0010333,terpene synthase activity,MF
+CcaTr_000213,GO:0016747,acyltransferase activity,MF
+CcaTr_000213,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000214,GO:0020037,heme binding,MF
+CcaTr_000214,GO:0009414,response to water deprivation,BP
+CcaTr_000214,GO:0055114,oxidation-reduction process,BP
+CcaTr_000215,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000215,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000215,GO:0005634,nucleus,CC
+CcaTr_000215,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000216,GO:0016747,acyltransferase activity,MF
+CcaTr_000216,GO:0006950,response to stress,BP
+CcaTr_000216,GO:0003824,catalytic activity,MF
+CcaTr_000216,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000217,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000217,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000218,GO:0005634,nucleus,CC
+CcaTr_000219,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000219,GO:0006950,response to stress,BP
+CcaTr_000219,GO:0009414,response to water deprivation,BP
+CcaTr_000220,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000220,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000221,GO:0005524,ATP binding,MF
+CcaTr_000221,GO:0016020,membrane,CC
+CcaTr_000221,GO:0003824,catalytic activity,MF
+CcaTr_000221,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000221,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000222,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000222,GO:0009507,chloroplast,CC
+CcaTr_000222,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000222,GO:0005634,nucleus,CC
+CcaTr_000223,GO:0010333,terpene synthase activity,MF
+CcaTr_000223,GO:0006950,response to stress,BP
+CcaTr_000223,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000224,GO:0005634,nucleus,CC
+CcaTr_000224,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000225,GO:0020037,heme binding,MF
+CcaTr_000226,GO:0009058,biosynthetic process,BP
+CcaTr_000226,GO:0009507,chloroplast,CC
+CcaTr_000227,GO:0009058,biosynthetic process,BP
+CcaTr_000227,GO:0000287,magnesium ion binding,MF
+CcaTr_000227,GO:0010333,terpene synthase activity,MF
+CcaTr_000227,GO:0055114,oxidation-reduction process,BP
+CcaTr_000228,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000228,GO:0005737,cytoplasm,CC
+CcaTr_000228,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000229,GO:0006950,response to stress,BP
+CcaTr_000229,GO:0010333,terpene synthase activity,MF
+CcaTr_000229,GO:0003824,catalytic activity,MF
+CcaTr_000229,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000230,GO:0016747,acyltransferase activity,MF
+CcaTr_000230,GO:0009414,response to water deprivation,BP
+CcaTr_000230,GO:0003824,catalytic activity,MF
+CcaTr_000231,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000231,GO:0016020,membrane,CC
+CcaTr_000231,GO:0016747,acyltransferase activity,MF
+CcaTr_000231,GO:0055114,oxidation-reduction process,BP
+CcaTr_000232,GO:0016020,membrane,CC
+CcaTr_000232,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000232,GO:0020037,heme binding,MF
+CcaTr_000232,GO:0016747,acyltransferase activity,MF
+CcaTr_000233,GO:0016020,membrane,CC
+CcaTr_000233,GO:0055114,oxidation-reduction process,BP
+CcaTr_000233,GO:0016747,acyltransferase activity,MF
+CcaTr_000233,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000234,GO:0000287,magnesium ion binding,MF
+CcaTr_000234,GO:0016020,membrane,CC
+CcaTr_000234,GO:0005524,ATP binding,MF
+CcaTr_000234,GO:0010333,terpene synthase activity,MF
+CcaTr_000235,GO:0003824,catalytic activity,MF
+CcaTr_000235,GO:0016747,acyltransferase activity,MF
+CcaTr_000236,GO:0006950,response to stress,BP
+CcaTr_000236,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000237,GO:0010333,terpene synthase activity,MF
+CcaTr_000237,GO:0009414,response to water deprivation,BP
+CcaTr_000237,GO:0005634,nucleus,CC
+CcaTr_000237,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000238,GO:0000287,magnesium ion binding,MF
+CcaTr_000238,GO:0009414,response to water deprivation,BP
+CcaTr_000238,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000239,GO:0000287,magnesium ion binding,MF
+CcaTr_000239,GO:0016020,membrane,CC
+CcaTr_000239,GO:0055114,oxidation-reduction process,BP
+CcaTr_000239,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000239,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000240,GO:0006950,response to stress,BP
+CcaTr_000240,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000241,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000241,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000242,GO:0000287,magnesium ion binding,MF
+CcaTr_000242,GO:0016020,membrane,CC
+CcaTr_000242,GO:0055114,oxidation-reduction process,BP
+CcaTr_000242,GO:0016747,acyltransferase activity,MF
+CcaTr_000243,GO:0010333,terpene synthase activity,MF
+CcaTr_000243,GO:0005524,ATP binding,MF
+CcaTr_000243,GO:0055114,oxidation-reduction process,BP
+CcaTr_000243,GO:0009058,biosynthetic process,BP
+CcaTr_000244,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000244,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000244,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000245,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000245,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000245,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000246,GO:0009507,chloroplast,CC
+CcaTr_000246,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000247,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000247,GO:0020037,heme binding,MF
+CcaTr_000247,GO:0010333,terpene synthase activity,MF
+CcaTr_000247,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000248,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000248,GO:0009058,biosynthetic process,BP
+CcaTr_000248,GO:0003824,catalytic activity,MF
+CcaTr_000249,GO:0005634,nucleus,CC
+CcaTr_000249,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000250,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000250,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000251,GO:0006950,response to stress,BP
+CcaTr_000251,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000251,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000251,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000251,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000252,GO:0005737,cytoplasm,CC
+CcaTr_000252,GO:0000287,magnesium ion binding,MF
+CcaTr_000253,GO:0005524,ATP binding,MF
+CcaTr_000253,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000253,GO:0009414,response to water deprivation,BP
+CcaTr_000254,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000254,GO:0009507,chloroplast,CC
+CcaTr_000254,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000255,GO:0009414,response to water deprivation,BP
+CcaTr_000255,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000255,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000255,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000256,GO:0055114,oxidation-reduction process,BP
+CcaTr_000256,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000256,GO:0016747,acyltransferase activity,MF
+CcaTr_000256,GO:0016020,membrane,CC
+CcaTr_000257,GO:0000287,magnesium ion binding,MF
+CcaTr_000258,GO:0016747,acyltransferase activity,MF
+CcaTr_000258,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000258,GO:0005524,ATP binding,MF
+CcaTr_000259,GO:0016020,membrane,CC
+CcaTr_000259,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000260,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000260,GO:0009507,chloroplast,CC
+CcaTr_000260,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000260,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000260,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000261,GO:0016020,membrane,CC
+CcaTr_000261,GO:0009507,chloroplast,CC
+CcaTr_000262,GO:0009414,response to water deprivation,BP
+CcaTr_000262,GO:0000287,magnesium ion binding,MF
+CcaTr_000262,GO:0003824,catalytic activity,MF
+CcaTr_000262,GO:0009058,biosynthetic process,BP
+CcaTr_000262,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000263,GO:0003824,catalytic activity,MF
+CcaTr_000264,GO:0009058,biosynthetic process,BP
+CcaTr_000264,GO:0009507,chloroplast,CC
+CcaTr_000265,GO:0010333,terpene synthase activity,MF
+CcaTr_000265,GO:0055114,oxidation-reduction process,BP
+CcaTr_000265,GO:0009507,chloroplast,CC
+CcaTr_000265,GO:0009414,response to water deprivation,BP
+CcaTr_000265,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000266,GO:0005737,cytoplasm,CC
+CcaTr_000266,GO:0003824,catalytic activity,MF
+CcaTr_000267,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000267,GO:0009414,response to water deprivation,BP
+CcaTr_000268,GO:0000287,magnesium ion binding,MF
+CcaTr_000268,GO:0005634,nucleus,CC
+CcaTr_000268,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000268,GO:0005524,ATP binding,MF
+CcaTr_000268,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000269,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000269,GO:0010333,terpene synthase activity,MF
+CcaTr_000269,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000270,GO:0009058,biosynthetic process,BP
+CcaTr_000270,GO:0055114,oxidation-reduction process,BP
+CcaTr_000271,GO:0016020,membrane,CC
+CcaTr_000271,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000271,GO:0010333,terpene synthase activity,MF
+CcaTr_000271,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000272,GO:0009058,biosynthetic process,BP
+CcaTr_000272,GO:0000287,magnesium ion binding,MF
+CcaTr_000272,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000273,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000273,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000274,GO:0003824,catalytic activity,MF
+CcaTr_000274,GO:0016747,acyltransferase activity,MF
+CcaTr_000275,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000275,GO:0020037,heme binding,MF
+CcaTr_000275,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000276,GO:0005634,nucleus,CC
+CcaTr_000276,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000277,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000277,GO:0005524,ATP binding,MF
+CcaTr_000277,GO:0005634,nucleus,CC
+CcaTr_000278,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000278,GO:0005737,cytoplasm,CC
+CcaTr_000278,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000279,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000280,GO:0010333,terpene synthase activity,MF
+CcaTr_000280,GO:0005737,cytoplasm,CC
+CcaTr_000281,GO:0055114,oxidation-reduction process,BP
+CcaTr_000281,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000282,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000282,GO:0006950,response to stress,BP
+CcaTr_000283,GO:0016747,acyltransferase activity,MF
+CcaTr_000283,GO:0009414,response to water deprivation,BP
+CcaTr_000284,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000284,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000285,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000285,GO:0020037,heme binding,MF
+CcaTr_000285,GO:0016020,membrane,CC
+CcaTr_000285,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000285,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000286,GO:0005737,cytoplasm,CC
+CcaTr_000287,GO:0016020,membrane,CC
+CcaTr_000288,GO:0005524,ATP binding,MF
+CcaTr_000288,GO:0016020,membrane,CC
+CcaTr_000288,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000289,GO:0005737,cytoplasm,CC
+CcaTr_000289,GO:0006950,response to stress,BP
+CcaTr_000290,GO:0016747,acyltransferase activity,MF
+CcaTr_000290,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000291,GO:0020037,heme binding,MF
+CcaTr_000291,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000291,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000292,GO:0003824,catalytic activity,MF
+CcaTr_000292,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000292,GO:0005634,nucleus,CC
+CcaTr_000292,GO:0009058,biosynthetic process,BP
+CcaTr_000292,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000293,GO:0016020,membrane,CC
+CcaTr_000293,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000294,GO:0010333,terpene synthase activity,MF
+CcaTr_000295,GO:0005737,cytoplasm,CC
+CcaTr_000296,GO:0005524,ATP binding,MF
+CcaTr_000296,GO:0005737,cytoplasm,CC
+CcaTr_000296,GO:0000287,magnesium ion binding,MF
+CcaTr_000296,GO:0003824,catalytic activity,MF
+CcaTr_000297,GO:0009414,response to water deprivation,BP
+CcaTr_000297,GO:0005634,nucleus,CC
+CcaTr_000297,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000298,GO:0009058,biosynthetic process,BP
+CcaTr_000298,GO:0003824,catalytic activity,MF
+CcaTr_000298,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000299,GO:0005634,nucleus,CC
+CcaTr_000299,GO:0009058,biosynthetic process,BP
+CcaTr_000299,GO:0003824,catalytic activity,MF
+CcaTr_000299,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000300,GO:0055114,oxidation-reduction process,BP
+CcaTr_000300,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000301,GO:0016020,membrane,CC
+CcaTr_000301,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000301,GO:0016747,acyltransferase activity,MF
+CcaTr_000302,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000303,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000303,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000304,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000304,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000305,GO:0009414,response to water deprivation,BP
+CcaTr_000305,GO:0055114,oxidation-reduction process,BP
+CcaTr_000305,GO:0000287,magnesium ion binding,MF
+CcaTr_000306,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000306,GO:0005524,ATP binding,MF
+CcaTr_000306,GO:0005634,nucleus,CC
+CcaTr_000306,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000307,GO:0009058,biosynthetic process,BP
+CcaTr_000307,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000307,GO:0010333,terpene synthase activity,MF
+CcaTr_000308,GO:0009058,biosynthetic process,BP
+CcaTr_000308,GO:0010333,terpene synthase activity,MF
+CcaTr_000308,GO:0016747,acyltransferase activity,MF
+CcaTr_000309,GO:0009507,chloroplast,CC
+CcaTr_000309,GO:0005634,nucleus,CC
+CcaTr_000310,GO:0005634,nucleus,CC
+CcaTr_000310,GO:0003824,catalytic activity,MF
+CcaTr_000310,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000311,GO:0005524,ATP binding,MF
+CcaTr_000311,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000312,GO:0009058,biosynthetic process,BP
+CcaTr_000312,GO:0006950,response to stress,BP
+CcaTr_000312,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000313,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000313,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000313,GO:0005737,cytoplasm,CC
+CcaTr_000313,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000314,GO:0055114,oxidation-reduction process,BP
+CcaTr_000315,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000315,GO:0006950,response to stress,BP
+CcaTr_000315,GO:0005524,ATP binding,MF
+CcaTr_000315,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000316,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000316,GO:0005524,ATP binding,MF
+CcaTr_000316,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000317,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000317,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000318,GO:0009414,response to water deprivation,BP
+CcaTr_000318,GO:0016747,acyltransferase activity,MF
+CcaTr_000319,GO:0000287,magnesium ion binding,MF
+CcaTr_000319,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000319,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000320,GO:0020037,heme binding,MF
+CcaTr_000320,GO:0009058,biosynthetic process,BP
+CcaTr_000320,GO:0010333,terpene synthase activity,MF
+CcaTr_000320,GO:0000287,magnesium ion binding,MF
+CcaTr_000321,GO:0055114,oxidation-reduction process,BP
+CcaTr_000321,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000321,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000321,GO:0020037,heme binding,MF
+CcaTr_000322,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000323,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000323,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000323,GO:0003824,catalytic activity,MF
+CcaTr_000324,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000324,GO:0005524,ATP binding,MF
+CcaTr_000324,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000325,GO:0055114,oxidation-reduction process,BP
+CcaTr_000325,GO:0016747,acyltransferase activity,MF
+CcaTr_000326,GO:0009414,response to water deprivation,BP
+CcaTr_000326,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000326,GO:0009058,biosynthetic process,BP
+CcaTr_000326,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000327,GO:0005634,nucleus,CC
+CcaTr_000327,GO:0000287,magnesium ion binding,MF
+CcaTr_000327,GO:0009507,chloroplast,CC
+CcaTr_000328,GO:0055114,oxidation-reduction process,BP
+CcaTr_000329,GO:0055114,oxidation-reduction process,BP
+CcaTr_000329,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000329,GO:0016020,membrane,CC
+CcaTr_000329,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000330,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000330,GO:0016020,membrane,CC
+CcaTr_000330,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000330,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000330,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000331,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000331,GO:0016020,membrane,CC
+CcaTr_000331,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000332,GO:0010333,terpene synthase activity,MF
+CcaTr_000332,GO:0005524,ATP binding,MF
+CcaTr_000333,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000333,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000333,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000334,GO:0055114,oxidation-reduction process,BP
+CcaTr_000334,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000334,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000334,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000335,GO:0006950,response to stress,BP
+CcaTr_000335,GO:0020037,heme binding,MF
+CcaTr_000335,GO:0005634,nucleus,CC
+CcaTr_000336,GO:0000287,magnesium ion binding,MF
+CcaTr_000336,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000336,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000336,GO:0020037,heme binding,MF
+CcaTr_000337,GO:0009414,response to water deprivation,BP
+CcaTr_000337,GO:0020037,heme binding,MF
+CcaTr_000337,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000338,GO:0006950,response to stress,BP
+CcaTr_000338,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000339,GO:0020037,heme binding,MF
+CcaTr_000339,GO:0000287,magnesium ion binding,MF
+CcaTr_000339,GO:0016020,membrane,CC
+CcaTr_000340,GO:0055114,oxidation-reduction process,BP
+CcaTr_000340,GO:0009414,response to water deprivation,BP
+CcaTr_000340,GO:0000287,magnesium ion binding,MF
+CcaTr_000340,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000341,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000341,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000341,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000342,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000343,GO:0009414,response to water deprivation,BP
+CcaTr_000343,GO:0016747,acyltransferase activity,MF
+CcaTr_000344,GO:0005634,nucleus,CC
+CcaTr_000344,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000344,GO:0055114,oxidation-reduction process,BP
+CcaTr_000345,GO:0005737,cytoplasm,CC
+CcaTr_000346,GO:0016020,membrane,CC
+CcaTr_000346,GO:0000287,magnesium ion binding,MF
+CcaTr_000346,GO:0016747,acyltransferase activity,MF
+CcaTr_000346,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000347,GO:0020037,heme binding,MF
+CcaTr_000347,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000348,GO:0005524,ATP binding,MF
+CcaTr_000348,GO:0055114,oxidation-reduction process,BP
+CcaTr_000348,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000348,GO:0005737,cytoplasm,CC
+CcaTr_000349,GO:0009414,response to water deprivation,BP
+CcaTr_000349,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000349,GO:0006950,response to stress,BP
+CcaTr_000349,GO:0000287,magnesium ion binding,MF
+CcaTr_000350,GO:0016020,membrane,CC
+CcaTr_000350,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000351,GO:0016020,membrane,CC
+CcaTr_000351,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000351,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000351,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000352,GO:0016747,acyltransferase activity,MF
+CcaTr_000352,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000353,GO:0005737,cytoplasm,CC
+CcaTr_000353,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000353,GO:0016020,membrane,CC
+CcaTr_000354,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000354,GO:0005737,cytoplasm,CC
+CcaTr_000354,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000355,GO:0009058,biosynthetic process,BP
+CcaTr_000355,GO:0020037,heme binding,MF
+CcaTr_000355,GO:0009507,chloroplast,CC
+CcaTr_000355,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000356,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000357,GO:0000287,magnesium ion binding,MF
+CcaTr_000357,GO:0009414,response to water deprivation,BP
+CcaTr_000357,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000357,GO:0020037,heme binding,MF
+CcaTr_000357,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000358,GO:0009414,response to water deprivation,BP
+CcaTr_000358,GO:0003824,catalytic activity,MF
+CcaTr_000358,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000358,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000359,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000359,GO:0005634,nucleus,CC
+CcaTr_000359,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000359,GO:0006950,response to stress,BP
+CcaTr_000359,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000360,GO:0000287,magnesium ion binding,MF
+CcaTr_000360,GO:0009507,chloroplast,CC
+CcaTr_000361,GO:0006950,response to stress,BP
+CcaTr_000361,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000362,GO:0009414,response to water deprivation,BP
+CcaTr_000362,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000363,GO:0003824,catalytic activity,MF
+CcaTr_000363,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000364,GO:0005737,cytoplasm,CC
+CcaTr_000364,GO:0010333,terpene synthase activity,MF
+CcaTr_000364,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000364,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000364,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000365,GO:0006950,response to stress,BP
+CcaTr_000365,GO:0009507,chloroplast,CC
+CcaTr_000365,GO:0005524,ATP binding,MF
+CcaTr_000365,GO:0020037,heme binding,MF
+CcaTr_000365,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000366,GO:0006950,response to stress,BP
+CcaTr_000366,GO:0005634,nucleus,CC
+CcaTr_000366,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000366,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000367,GO:0000287,magnesium ion binding,MF
+CcaTr_000367,GO:0009414,response to water deprivation,BP
+CcaTr_000367,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000368,GO:0009507,chloroplast,CC
+CcaTr_000368,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000368,GO:0016020,membrane,CC
+CcaTr_000368,GO:0006950,response to stress,BP
+CcaTr_000369,GO:0009414,response to water deprivation,BP
+CcaTr_000369,GO:0003824,catalytic activity,MF
+CcaTr_000369,GO:0055114,oxidation-reduction process,BP
+CcaTr_000369,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000370,GO:0005737,cytoplasm,CC
+CcaTr_000370,GO:0020037,heme binding,MF
+CcaTr_000370,GO:0006950,response to stress,BP
+CcaTr_000370,GO:0005524,ATP binding,MF
+CcaTr_000370,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000371,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000372,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000372,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000372,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000373,GO:0005634,nucleus,CC
+CcaTr_000373,GO:0000287,magnesium ion binding,MF
+CcaTr_000373,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000374,GO:0009414,response to water deprivation,BP
+CcaTr_000375,GO:0055114,oxidation-reduction process,BP
+CcaTr_000375,GO:0005634,nucleus,CC
+CcaTr_000375,GO:0009507,chloroplast,CC
+CcaTr_000376,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000376,GO:0010333,terpene synthase activity,MF
+CcaTr_000376,GO:0016020,membrane,CC
+CcaTr_000376,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000377,GO:0010333,terpene synthase activity,MF
+CcaTr_000377,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000377,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000378,GO:0020037,heme binding,MF
+CcaTr_000378,GO:0009058,biosynthetic process,BP
+CcaTr_000378,GO:0055114,oxidation-reduction process,BP
+CcaTr_000378,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000379,GO:0055114,oxidation-reduction process,BP
+CcaTr_000380,GO:0009507,chloroplast,CC
+CcaTr_000380,GO:0055114,oxidation-reduction process,BP
+CcaTr_000380,GO:0005634,nucleus,CC
+CcaTr_000380,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000380,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000381,GO:0016020,membrane,CC
+CcaTr_000381,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000382,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000382,GO:0010333,terpene synthase activity,MF
+CcaTr_000382,GO:0005737,cytoplasm,CC
+CcaTr_000383,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000383,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000383,GO:0020037,heme binding,MF
+CcaTr_000383,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000383,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000384,GO:0016747,acyltransferase activity,MF
+CcaTr_000384,GO:0009414,response to water deprivation,BP
+CcaTr_000384,GO:0005737,cytoplasm,CC
+CcaTr_000384,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000385,GO:0009058,biosynthetic process,BP
+CcaTr_000386,GO:0009414,response to water deprivation,BP
+CcaTr_000386,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000387,GO:0000287,magnesium ion binding,MF
+CcaTr_000387,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000387,GO:0009507,chloroplast,CC
+CcaTr_000388,GO:0009507,chloroplast,CC
+CcaTr_000388,GO:0006950,response to stress,BP
+CcaTr_000389,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000389,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000389,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000389,GO:0005737,cytoplasm,CC
+CcaTr_000390,GO:0005634,nucleus,CC
+CcaTr_000390,GO:0055114,oxidation-reduction process,BP
+CcaTr_000390,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000391,GO:0016020,membrane,CC
+CcaTr_000391,GO:0000287,magnesium ion binding,MF
+CcaTr_000391,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000392,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000392,GO:0010333,terpene synthase activity,MF
+CcaTr_000392,GO:0006950,response to stress,BP
+CcaTr_000392,GO:0009058,biosynthetic process,BP
+CcaTr_000393,GO:0016747,acyltransferase activity,MF
+CcaTr_000393,GO:0009414,response to water deprivation,BP
+CcaTr_000394,GO:0003824,catalytic activity,MF
+CcaTr_000394,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000395,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000395,GO:0009414,response to water deprivation,BP
+CcaTr_000396,GO:0020037,heme binding,MF
+CcaTr_000397,GO:0055114,oxidation-reduction process,BP
+CcaTr_000397,GO:0005634,nucleus,CC
+CcaTr_000397,GO:0009058,biosynthetic process,BP
+CcaTr_000397,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000397,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000398,GO:0009414,response to water deprivation,BP
+CcaTr_000398,GO:0010333,terpene synthase activity,MF
+CcaTr_000399,GO:0010333,terpene synthase activity,MF
+CcaTr_000399,GO:0055114,oxidation-reduction process,BP
+CcaTr_000400,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000400,GO:0003824,catalytic activity,MF
+CcaTr_000400,GO:0020037,heme binding,MF
+CcaTr_000401,GO:0009414,response to water deprivation,BP
+CcaTr_000402,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000402,GO:0005737,cytoplasm,CC
+CcaTr_000403,GO:0010333,terpene synthase activity,MF
+CcaTr_000403,GO:0005737,cytoplasm,CC
+CcaTr_000403,GO:0016747,acyltransferase activity,MF
+CcaTr_000403,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000404,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000404,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000405,GO:0000287,magnesium ion binding,MF
+CcaTr_000405,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000405,GO:0010333,terpene synthase activity,MF
+CcaTr_000405,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000406,GO:0016020,membrane,CC
+CcaTr_000406,GO:0055114,oxidation-reduction process,BP
+CcaTr_000407,GO:0000287,magnesium ion binding,MF
+CcaTr_000407,GO:0009058,biosynthetic process,BP
+CcaTr_000407,GO:0020037,heme binding,MF
+CcaTr_000407,GO:0009414,response to water deprivation,BP
+CcaTr_000407,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000408,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000408,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000408,GO:0055114,oxidation-reduction process,BP
+CcaTr_000408,GO:0006950,response to stress,BP
+CcaTr_000409,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000409,GO:0009058,biosynthetic process,BP
+CcaTr_000409,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000410,GO:0005737,cytoplasm,CC
+CcaTr_000410,GO:0003824,catalytic activity,MF
+CcaTr_000410,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000410,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000411,GO:0009058,biosynthetic process,BP
+CcaTr_000411,GO:0003824,catalytic activity,MF
+CcaTr_000411,GO:0000287,magnesium ion binding,MF
+CcaTr_000411,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000412,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000412,GO:0005524,ATP binding,MF
+CcaTr_000412,GO:0016747,acyltransferase activity,MF
+CcaTr_000413,GO:0010333,terpene synthase activity,MF
+CcaTr_000414,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000414,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000414,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000415,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000416,GO:0005524,ATP binding,MF
+CcaTr_000416,GO:0000287,magnesium ion binding,MF
+CcaTr_000417,GO:0009507,chloroplast,CC
+CcaTr_000417,GO:0000287,magnesium ion binding,MF
+CcaTr_000417,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000417,GO:0009414,response to water deprivation,BP
+CcaTr_000417,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000418,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000419,GO:0009058,biosynthetic process,BP
+CcaTr_000420,GO:0000287,magnesium ion binding,MF
+CcaTr_000420,GO:0016747,acyltransferase activity,MF
+CcaTr_000420,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000420,GO:0020037,heme binding,MF
+CcaTr_000420,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000421,GO:0009058,biosynthetic process,BP
+CcaTr_000421,GO:0005737,cytoplasm,CC
+CcaTr_000421,GO:0016747,acyltransferase activity,MF
+CcaTr_000422,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000422,GO:0006950,response to stress,BP
+CcaTr_000422,GO:0009058,biosynthetic process,BP
+CcaTr_000423,GO:0006950,response to stress,BP
+CcaTr_000424,GO:0005737,cytoplasm,CC
+CcaTr_000424,GO:0055114,oxidation-reduction process,BP
+CcaTr_000424,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000424,GO:0010333,terpene synthase activity,MF
+CcaTr_000425,GO:0016020,membrane,CC
+CcaTr_000425,GO:0055114,oxidation-reduction process,BP
+CcaTr_000425,GO:0000287,magnesium ion binding,MF
+CcaTr_000425,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000426,GO:0016747,acyltransferase activity,MF
+CcaTr_000426,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000426,GO:0006950,response to stress,BP
+CcaTr_000427,GO:0000287,magnesium ion binding,MF
+CcaTr_000427,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000427,GO:0020037,heme binding,MF
+CcaTr_000428,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000428,GO:0003824,catalytic activity,MF
+CcaTr_000429,GO:0005524,ATP binding,MF
+CcaTr_000429,GO:0020037,heme binding,MF
+CcaTr_000430,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000431,GO:0009507,chloroplast,CC
+CcaTr_000431,GO:0005737,cytoplasm,CC
+CcaTr_000431,GO:0003824,catalytic activity,MF
+CcaTr_000431,GO:0010333,terpene synthase activity,MF
+CcaTr_000431,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000432,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000432,GO:0009699,phenylpropanoid biosynthetic process,BP
+CcaTr_000432,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000433,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000433,GO:0005737,cytoplasm,CC
+CcaTr_000433,GO:0009414,response to water deprivation,BP
+CcaTr_000433,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000434,GO:0009507,chloroplast,CC
+CcaTr_000434,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000434,GO:0020037,heme binding,MF
+CcaTr_000435,GO:0003824,catalytic activity,MF
+CcaTr_000435,GO:0016020,membrane,CC
+CcaTr_000435,GO:0009058,biosynthetic process,BP
+CcaTr_000436,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000437,GO:0055114,oxidation-reduction process,BP
+CcaTr_000437,GO:0009507,chloroplast,CC
+CcaTr_000437,GO:0006355,"regulation of transcription, DNA-templated",BP
+CcaTr_000437,GO:0009058,biosynthetic process,BP
+CcaTr_000438,GO:0003824,catalytic activity,MF
+CcaTr_000438,GO:0055114,oxidation-reduction process,BP
+CcaTr_000438,GO:0005634,nucleus,CC
+CcaTr_000438,GO:0009414,response to water deprivation,BP
+CcaTr_000438,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000439,GO:0005737,cytoplasm,CC
+CcaTr_000439,GO:0055114,oxidation-reduction process,BP
+CcaTr_000439,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000439,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000440,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000440,GO:0010333,terpene synthase activity,MF
+CcaTr_000440,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000441,GO:0005737,cytoplasm,CC
+CcaTr_000441,GO:0020037,heme binding,MF
+CcaTr_000441,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000441,GO:0003824,catalytic activity,MF
+CcaTr_000441,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000442,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000443,GO:0003824,catalytic activity,MF
+CcaTr_000443,GO:0000287,magnesium ion binding,MF
+CcaTr_000444,GO:0006950,response to stress,BP
+CcaTr_000444,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000444,GO:0016020,membrane,CC
+CcaTr_000444,GO:0020037,heme binding,MF
+CcaTr_000444,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000445,GO:0005524,ATP binding,MF
+CcaTr_000445,GO:0016020,membrane,CC
+CcaTr_000446,GO:0005783,endoplasmic reticulum,CC
+CcaTr_000446,GO:0016020,membrane,CC
+CcaTr_000446,GO:0005524,ATP binding,MF
+CcaTr_000446,GO:0020037,heme binding,MF
+CcaTr_000447,GO:0005634,nucleus,CC
+CcaTr_000448,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000448,GO:0055114,oxidation-reduction process,BP
+CcaTr_000448,GO:0005524,ATP binding,MF
+CcaTr_000449,GO:0010333,terpene synthase activity,MF
+CcaTr_000449,GO:0005975,carbohydrate metabolic process,BP
+CcaTr_000449,GO:0003700,DNA-binding transcription factor activity,MF
+CcaTr_000450,GO:0005737,cytoplasm,CC
+CcaTr_000450,GO:0016114,terpenoid biosynthetic process,BP
+CcaTr_000450,GO:0003700,DNA-binding transcription factor activity,MF
