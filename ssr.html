@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSR Details | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Database › <a href="ssr_search.html">SSR Search</a> › <span id="crumb"></span></div>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('db');
+const id = P('id'); $('#crumb').textContent = id; loading($('#out'));
+DB('transcripts', 'ssr', 'primers').then(db => {
+  const s = db.ssrById.get(id);
+  if (!s) { $('#out').innerHTML = `<h1>SSR not found</h1><div class="alert err">No SSR with ID <b>${esc(id)}</b>. <a href="ssr_search.html">Back to search</a>.</div>`; return; }
+  const t = db.trById.get(s.transcript_id), pr = db.primers.filter(p => p.ssr_id === id).sort((a, b) => a.pair_no - b.pair_no);
+  document.title = id + ' | CcaesiaDB';
+  $('#out').innerHTML = `<h1>SSR marker <span class="mono">${esc(id)}</span></h1>
+  <div class="grid g2">
+    <div class="card"><div class="card-h">SSR information</div><table class="kv">
+      <tr><th>SSR ID</th><td class="mono">${esc(id)}</td></tr><tr><th>Transcript ID</th><td>${linkTr(s.transcript_id)}</td></tr>
+      <tr><th>SSR type</th><td>${esc(s.ssr_type)}</td></tr><tr><th>Motif / repeat</th><td class="mono">${esc(s.motif_repeat)}</td></tr>
+      <tr><th>Repeat number</th><td>${s.repeat_count}</td></tr><tr><th>SSR length</th><td>${s.ssr_length} bp</td></tr>
+      <tr><th>Position in transcript</th><td>${s.start_pos} – ${s.end_pos}</td></tr>
+      <tr><th>Perfect repeat</th><td>${s.is_perfect ? '<span class="badge ok">Yes</span>' : '<span class="badge">No (imperfect/compound)</span>'}</td></tr></table></div>
+    <div class="card"><div class="card-h">Source transcript</div><table class="kv">
+      <tr><th>Annotation</th><td>${esc(t?.annotation)}</td></tr><tr><th>Transcript length</th><td>${fmt(t?.length)} bp</td></tr>
+      <tr><th>GC content</th><td>${t?.gc_content} %</td></tr></table>
+      <p style="margin-top:14px"><a class="btn btn-outline btn-sm" href="transcript.html?id=${enc(s.transcript_id)}">Full annotation, GO &amp; Pfam &rarr;</a></p></div>
+  </div>
+  <div class="card" id="primers"><div class="card-h">Primer details (${pr.length} pairs)</div>${table(pr, [
+    ['Pair', r => r.pair_no, 'num'], ['Forward primer (5′→3′)', r => r.forward_primer, 'mono'], ['Tm °C', r => r.fwd_tm, 'num'], ['GC %', r => r.fwd_gc, 'num'],
+    ['Reverse primer (5′→3′)', r => r.reverse_primer, 'mono'], ['Tm °C', r => r.rev_tm, 'num'], ['GC %', r => r.rev_gc, 'num'], ['Product (bp)', r => r.product_size, 'num']], { paged: false })}</div>
+  <div class="card"><div class="card-h">Transcript sequence (SSR highlighted)</div>
+    <p><button class="btn btn-outline btn-sm" data-copy="#seq">Copy sequence</button> <button class="btn btn-outline btn-sm" id="fa">Download FASTA</button></p>
+    <pre class="seq" id="seq">${highlightSeq(t.sequence, s.start_pos, s.end_pos)}</pre></div>`;
+  $('#fa').onclick = () => saveFASTA(t.transcript_id + '.fasta', [[`${t.transcript_id} ${t.annotation}`, t.sequence]]);
+  if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+}).catch(e => fail($('#out'), e));
+</script>
+</body>
+</html>

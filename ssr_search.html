@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSR Search | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Database › SSR Search</div>
+<h1>SSR Marker Search</h1>
+<p class="lead">Search genic SSR markers mined from the <i>Curcuma caesia</i> transcriptome. Click an SSR ID to see its primers, and a transcript ID to see its annotation and sequence.</p>
+<div class="tabs" id="tabs"></div>
+<div class="tabpanel">
+  <form id="f" class="form-row">
+    <input type="hidden" name="tab"><input type="hidden" name="go" value="1">
+    <div class="field" data-tab="id"><label>SSR ID</label><input type="text" name="ssr_id" placeholder="e.g. CcaSSR_000012"></div>
+    <div class="field" data-tab="type combo"><label>SSR type</label><select name="ssr_type"><option value="">Any</option><option>Mono</option><option>Di</option><option>Tri</option><option>Tetra</option><option>Penta</option><option>Hexa</option><option>Compound</option></select></div>
+    <div class="field" data-tab="motif combo"><label>Repeat motif</label><input type="text" name="motif" placeholder="e.g. AG, CCG, AAAT"></div>
+    <div class="field" data-tab="annot"><label>Annotation keyword</label><input type="text" name="annotation" placeholder="e.g. curcumin, synthase, MYB, P450"></div>
+    <div class="field" data-tab="combo" style="max-width:150px"><label>Min repeats</label><input type="number" min="1" name="min_rep"></div>
+    <div class="field" data-tab="combo" style="max-width:150px"><label>Max repeats</label><input type="number" min="1" name="max_rep"></div>
+    <button class="btn" type="submit">Search</button>
+    <a class="btn btn-outline" id="reset" href="#">Reset</a>
+  </form>
+  <p class="hint" style="margin-bottom:0">Leave fields blank and press Search to list all SSRs.</p>
+</div>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('db');
+const TABS = {id: 'By SSR ID', type: 'By SSR Type', motif: 'By Motif', annot: 'By Annotation', combo: 'Motif + Repeat'};
+const tab = TABS[P('tab')] ? P('tab') : 'id', f = $('#f');
+$('#tabs').innerHTML = Object.entries(TABS).map(([k, v]) => `<a href="?tab=${k}" class="${k === tab ? 'on' : ''}">${v}</a>`).join('');
+f.querySelectorAll('[data-tab]').forEach(el => { if (!el.dataset.tab.split(' ').includes(tab)) el.remove(); });
+fillForm(f); f.elements.tab.value = tab; $('#reset').href = '?tab=' + tab;
+if (P('go')) {
+  loading($('#out'));
+  DB('transcripts', 'ssr').then(db => {
+    const fl = Object.fromEntries(params()); const rows = filterSSR(db, fl);
+    $('#out').innerHTML = `<div class="resbar"><h2>Results <span class="badge">${fmt(rows.length)} SSRs</span></h2>
+      ${rows.length ? '<button class="btn btn-outline btn-sm" id="exp">&#8681; Export results (CSV)</button>' : ''}</div>` +
+      (rows.length ? table(rows, [
+        ['#', (r, i) => i + 1, 'num'], ['SSR ID', r => linkSSR(r.ssr_id)], ['Transcript ID', r => linkTr(r.transcript_id)],
+        ['SSR Type', r => r.ssr_type], ['Motif (repeat)', r => `<span class="mono">${esc(r.motif_repeat)}</span>`],
+        ['Repeats', r => r.repeat_count, 'num'], ['Length (bp)', r => r.ssr_length, 'num'],
+        ['Start–End', r => `${r.start_pos}–${r.end_pos}`, 'mono'], ['Perfect', r => perfBadge(r.is_perfect)],
+        ['Annotation', r => esc(db.trById.get(r.transcript_id)?.annotation)],
+        ['Primers', r => `<a class="btn btn-outline btn-sm" href="ssr.html?id=${enc(r.ssr_id)}#primers">View</a>`]])
+       : '<div class="alert info">No SSR matched your query. Try a broader keyword or a different motif.</div>');
+    $('#exp')?.addEventListener('click', () => saveCSV('Ccaesia_SSR_search.csv', withAnnot(db, rows), SSR_COLS));
+  }).catch(e => fail($('#out'), e));
+}
+</script>
+</body>
+</html>

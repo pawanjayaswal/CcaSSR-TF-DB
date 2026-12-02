@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick Search | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Quick search</div>
+<h1 id="h"></h1>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('');
+const qv = P('q'), ql = qv.toLowerCase(), motif = qv.toUpperCase().replace(/[^ACGT]/g, '');
+$('#h').textContent = `Quick search: “${qv}”`;
+if (!qv) $('#out').innerHTML = '<div class="alert info">Type an SSR ID, transcript ID, TF ID, motif, TF family or keyword in the search box above.</div>';
+else DB('transcripts', 'ssr', 'tf').then(db => {
+  const has = v => String(v).toLowerCase().includes(ql);
+  const ssr = db.ssr.filter(s => has(s.ssr_id) || has(s.transcript_id) || (motif && motif.length === qv.length && s.motif === motif) || has(db.trById.get(s.transcript_id)?.annotation || '')).slice(0, 50);
+  const tfs = db.tf.filter(t => [t.tf_id, t.transcript_id, t.family, t.best_hit].some(has)).slice(0, 50);
+  const tr = db.transcripts.filter(t => [t.transcript_id, t.annotation, t.pfam].some(has)).slice(0, 50);
+  $('#out').innerHTML = `<div class="grid g3" style="margin-bottom:20px"><div class="stat"><b>${ssr.length}</b><span>SSR hits${ssr.length === 50 ? ' (first 50)' : ''}</span></div>
+    <div class="stat"><b>${tfs.length}</b><span>Transcription factor hits</span></div><div class="stat"><b>${tr.length}</b><span>Transcript hits</span></div></div>` +
+    (ssr.length ? '<h2>SSRs</h2>' + table(ssr, [['SSR ID', r => linkSSR(r.ssr_id)], ['Transcript', r => linkTr(r.transcript_id)], ['Type', r => r.ssr_type], ['Motif', r => esc(r.motif_repeat), 'mono'], ['Annotation', r => esc(db.trById.get(r.transcript_id)?.annotation)]], { paged: false }) : '') +
+    (tfs.length ? '<h2>Transcription factors</h2>' + table(tfs, [['TF ID', r => r.tf_id, 'mono'], ['Transcript', r => linkTr(r.transcript_id)], ['Family', r => `<span class="badge">${esc(r.family)}</span>`], ['Best hit', r => esc(r.best_hit)]], { paged: false }) : '') +
+    (tr.length ? '<h2>Transcripts</h2>' + table(tr, [['Transcript', r => linkTr(r.transcript_id)], ['Annotation', r => esc(r.annotation)], ['Length', r => r.length, 'num']], { paged: false }) : '') +
+    (!ssr.length && !tfs.length && !tr.length ? '<div class="alert info">Nothing found. Try the <a href="ssr_search.html">advanced SSR search</a>.</div>' : '');
+}).catch(e => fail($('#out'), e));
+</script>
+</body>
+</html>

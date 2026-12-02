@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transcript Annotation | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Database › <a href="browse.html">Transcripts</a> › <span id="crumb"></span></div>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('db');
+const id = P('id'); $('#crumb').textContent = id; loading($('#out'));
+DB('transcripts', 'ssr', 'go_terms', 'tf').then(db => {
+  const t = db.trById.get(id);
+  if (!t) { $('#out').innerHTML = `<h1>Transcript not found</h1><div class="alert err">No transcript with ID <b>${esc(id)}</b>.</div>`; return; }
+  document.title = id + ' | CcaesiaDB';
+  const ssrs = db.ssr.filter(s => s.transcript_id === id).sort((a, b) => a.start_pos - b.start_pos);
+  const gos = db.go_terms.filter(g => g.transcript_id === id), tf = db.tf.find(x => x.transcript_id === id), first = ssrs[0];
+  $('#out').innerHTML = `<h1>Annotation of <span class="mono">${esc(id)}</span></h1>
+  <div class="grid g2">
+    <div class="card"><div class="card-h">Functional annotation</div><table class="kv">
+      <tr><th>Transcript ID</th><td class="mono">${esc(id)}</td></tr><tr><th>Description (BLASTx)</th><td>${esc(t.annotation)}</td></tr>
+      <tr><th>Pfam domain</th><td>${esc(t.pfam)}</td></tr><tr><th>EC number</th><td>${esc(t.ec_number)}</td></tr>
+      <tr><th>Length</th><td>${fmt(t.length)} bp</td></tr><tr><th>GC content</th><td>${t.gc_content} %</td></tr>
+      ${tf ? `<tr><th>Transcription factor</th><td><a href="tf.html?family=${enc(tf.family)}"><span class="badge">${esc(tf.family)}</span></a> <span class="mono">${esc(tf.tf_id)}</span></td></tr>` : ''}</table></div>
+    <div class="card"><div class="card-h">Gene Ontology</div>${gos.length ? table(gos, [
+      ['GO ID', r => `<a class="mono" href="go_search.html?go=1&go_id=${enc(r.go_id)}">${esc(r.go_id)}</a>`], ['Term', r => esc(r.go_term)],
+      ['Class', r => `<span class="badge">${r.go_class}</span>`]], { paged: false }) : '<p class="hint">No GO terms assigned.</p>'}</div>
+  </div>
+  <div class="card"><div class="card-h">SSRs in this transcript (${ssrs.length})</div>${ssrs.length ? table(ssrs, [
+    ['SSR ID', r => linkSSR(r.ssr_id)], ['Type', r => r.ssr_type], ['Motif (repeat)', r => esc(r.motif_repeat), 'mono'],
+    ['Start–End', r => `${r.start_pos}–${r.end_pos}`, 'mono'], ['Length', r => r.ssr_length, 'num']], { paged: false }) : '<p class="hint">No SSR detected in this transcript.</p>'}</div>
+  <div class="card"><div class="card-h">Transcript sequence${first ? ' (first SSR highlighted)' : ''}</div>
+    <p><button class="btn btn-outline btn-sm" data-copy="#seq">Copy sequence</button> <button class="btn btn-outline btn-sm" id="fa">Download FASTA</button></p>
+    <pre class="seq" id="seq">${highlightSeq(t.sequence, first?.start_pos ?? 0, first?.end_pos ?? -1)}</pre></div>`;
+  $('#fa').onclick = () => saveFASTA(id + '.fasta', [[`${id} ${t.annotation}`, t.sequence]]);
+}).catch(e => fail($('#out'), e));
+</script>
+</body>
+</html>

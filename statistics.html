@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Statistics</div>
+<h1>Database Statistics</h1>
+<div class="grid g4" id="kpi" style="margin-bottom:22px"></div>
+<div class="grid g2">
+  <div class="card"><div class="card-h">SSRs by repeat type</div><div id="c1"></div></div>
+  <div class="card"><div class="card-h">Top 15 repeat motifs</div><div id="c2"></div></div>
+  <div class="card"><div class="card-h">Transcription factor families</div><div id="c3"></div></div>
+  <div class="card"><div class="card-h">Repeat number distribution</div><div id="c4"></div></div>
+  <div class="card"><div class="card-h">GO annotations by class</div><div id="c5"></div></div>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('stats');
+DB('transcripts', 'ssr', 'primers', 'tf', 'go_terms').then(db => {
+  const avg = (a, k) => a.reduce((s, r) => s + r[k], 0) / Math.max(1, a.length), sizes = db.primers.map(p => p.product_size);
+  $('#kpi').innerHTML = [[fmt(db.ssr.length), 'Total SSRs'], [(db.ssr.length / db.transcripts.length).toFixed(2), 'SSRs per transcript'],
+    [fmt(Math.round(avg(db.transcripts, 'length'))) + ' bp', `Mean transcript length (GC ${avg(db.transcripts, 'gc_content').toFixed(1)}%)`],
+    [`${Math.min(...sizes)}–${Math.max(...sizes)}`, `Amplicon range, bp (mean ${Math.round(avg(db.primers, 'product_size'))})`]]
+    .map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+  $('#c1').innerHTML = bars(countBy(db.ssr, 'ssr_type'));
+  $('#c2').innerHTML = bars(countBy(db.ssr.filter(s => s.ssr_type !== 'Compound'), 'motif').slice(0, 15), 90);
+  $('#c3').innerHTML = bars(countBy(db.tf, 'family'), 110);
+  $('#c4').innerHTML = bars(countBy(db.ssr, 'repeat_count').sort((a, b) => a[0] - b[0]).map(([k, n]) => [k + ' repeats', n]), 110);
+  const G = { BP: 'Biological Process', MF: 'Molecular Function', CC: 'Cellular Component' };
+  $('#c5').innerHTML = bars(countBy(db.go_terms, 'go_class').map(([k, n]) => [G[k] || k, n]), 170);
+}).catch(e => fail($('#kpi'), e));
+</script>
+</body>
+</html>

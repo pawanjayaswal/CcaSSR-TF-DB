@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transcription Factors | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Database › Transcription Factors</div>
+<h1>Transcription Factors of <i>C. caesia</i></h1>
+<p class="lead">Transcripts were classified into TF families with iTAK/PlantTFDB and confirmed by BLASTx. Pick a family to list its members, or search by keyword. Each family can be downloaded as FASTA.</p>
+<div class="famgrid" id="fams" style="margin-bottom:22px"></div>
+<div class="card"><form id="f" class="form-row">
+  <div class="field"><label>TF family</label><select name="family" id="famsel"><option value="">All families</option></select></div>
+  <div class="field"><label>Keyword (TF ID, transcript ID, hit, species)</label><input type="text" name="kw" placeholder="e.g. Musa, CcaTF_00010"></div>
+  <button class="btn">Search</button></form></div>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('db');
+loading($('#out'));
+DB('transcripts', 'tf', 'tf_family').then(db => {
+  const cnt = Object.fromEntries(countBy(db.tf, 'family')), fam = P('family'), kw = P('kw').toLowerCase();
+  const fams = db.tf_family.map(f => ({ ...f, n: cnt[f.family] || 0 })).sort((a, b) => b.n - a.n || a.family.localeCompare(b.family));
+  const max = Math.max(1, ...fams.map(f => f.n));
+  $('#fams').innerHTML = fams.map(f => `<a class="fam${fam === f.family ? ' on' : ''}" href="?family=${enc(f.family)}" title="${esc(f.description)}"><b>${esc(f.family)}</b><span class="n">${f.n}</span><div class="bar"><i style="width:${Math.round(100 * f.n / max)}%"></i></div></a>`).join('');
+  $('#famsel').innerHTML += fams.map(f => `<option>${esc(f.family)}</option>`).join(''); fillForm($('#f'));
+  const fasta = rows => rows.map(t => [`${t.tf_id}|${t.transcript_id}|${t.family}|${t.best_hit}`, db.trById.get(t.transcript_id)?.sequence || '']);
+  if (fam || kw) {
+    const rows = db.tf.filter(t => (!fam || t.family === fam) && (!kw || [t.tf_id, t.transcript_id, t.best_hit, t.hit_species].some(v => v.toLowerCase().includes(kw))));
+    const d = db.tf_family.find(f => f.family === fam);
+    $('#out').innerHTML = (d ? `<div class="alert info"><b>${esc(fam)}</b>: ${esc(d.description)}</div>` : '') +
+      `<div class="resbar"><h2>TF transcripts <span class="badge">${fmt(rows.length)}</span></h2><span><button class="btn btn-outline btn-sm" id="csv">&#8681; Export results (CSV)</button> <button class="btn btn-sm" id="fa">&#8681; FASTA</button></span></div>` +
+      table(rows, [['TF ID', r => r.tf_id, 'mono'], ['Transcript ID', r => linkTr(r.transcript_id)], ['Family', r => `<span class="badge">${esc(r.family)}</span>`],
+        ['Best BLASTx hit', r => esc(r.best_hit)], ['Species', r => `<i>${esc(r.hit_species)}</i>`], ['E-value', r => r.evalue, 'mono'], ['Identity %', r => r.identity, 'num'], ['Length', r => r.length, 'num']]);
+    $('#csv').onclick = () => saveCSV(`Ccaesia_TF_${fam || 'search'}.csv`, rows, ['tf_id', 'transcript_id', 'family', 'best_hit', 'hit_species', 'evalue', 'identity', 'length']);
+    $('#fa').onclick = () => saveFASTA(`Ccaesia_TF_${(fam || 'search').replace(/\W/g, '_')}.fasta`, fasta(rows));
+  } else {
+    $('#out').innerHTML = `<div class="card"><div class="card-h light">TF family descriptions</div>${table(fams, [
+      ['Family', r => `<a href="?family=${enc(r.family)}"><b>${esc(r.family)}</b></a>`], ['Members', r => r.n, 'num'], ['Role', r => esc(r.description)],
+      ['FASTA', r => r.n ? `<button class="btn btn-outline btn-sm" data-fam="${esc(r.family)}">Download</button>` : '']], { paged: false })}</div>`;
+    $('#out').addEventListener('click', e => { const b = e.target.closest('[data-fam]'); if (b) saveFASTA(`Ccaesia_TF_${b.dataset.fam.replace(/\W/g, '_')}.fasta`, fasta(db.tf.filter(t => t.family === b.dataset.fam))); });
+  }
+}).catch(e => fail($('#out'), e));
+</script>
+</body>
+</html>
