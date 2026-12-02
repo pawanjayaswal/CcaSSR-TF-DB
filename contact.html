@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Contact Us</div>
+<h1>Contact Us</h1>
+<div class="grid g2">
+  <div class="card"><div class="card-h">Corresponding address</div>
+    <p><b>Dr. [Principal Investigator]</b><br>[Designation]<br>[Department / Division]<br>[Institute name]<br>[City, State – PIN]<br>India</p>
+    <table class="kv"><tr><th>E-mail</th><td><a id="mail"></a></td></tr><tr><th>Phone</th><td>+91-XXXX-XXXXXX</td></tr>
+      <tr><th>Website</th><td><a id="web"></a></td></tr><tr><th>Source code &amp; data</th><td><a id="repo" target="_blank" rel="noopener"></a></td></tr></table></div>
+  <div class="card"><div class="card-h">Citation</div>
+    <p>If you use CcaesiaDB, please cite:</p>
+    <p style="background:var(--ice);padding:12px;border-radius:8px;border:1px solid var(--line)">[Authors] (<span id="yr"></span>). CcaesiaDB: a transcriptome-derived SSR marker and transcription factor database of <i>Curcuma caesia</i> Roxb. <i>[Journal]</i>, [Volume]: [Pages]. DOI: [xx.xxxx/xxxxx]</p>
+    <p>For questions, data submission or bug reports, you can also use the <a href="feedback.html">Feedback</a> form.</p></div>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('contact');
+$('#mail').href = 'mailto:' + SITE.email; $('#mail').textContent = SITE.email;
+$('#web').href = SITE.pages; $('#web').textContent = SITE.pages;
+$('#repo').href = SITE.repo; $('#repo').textContent = SITE.repo.replace('https://', '');
+$('#yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

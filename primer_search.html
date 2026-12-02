@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primer Search | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Database › Primer Search</div>
+<h1>SSR Primer Search</h1>
+<p class="lead">Three primer pairs were designed for each SSR. Filter by SSR ID, primer sequence, expected amplicon size or repeat type.</p>
+<div class="card"><form id="f" class="form-row"><input type="hidden" name="go" value="1">
+  <div class="field"><label>SSR ID</label><input type="text" name="ssr_id" placeholder="CcaSSR_000001"></div>
+  <div class="field"><label>Primer sequence contains</label><input type="text" name="primer" placeholder="e.g. GCTAG"></div>
+  <div class="field" style="max-width:130px"><label>Min product</label><input type="number" name="min_size" placeholder="100"></div>
+  <div class="field" style="max-width:130px"><label>Max product</label><input type="number" name="max_size" placeholder="300"></div>
+  <div class="field" style="max-width:150px"><label>SSR type</label><select name="ssr_type"><option value="">Any</option><option>Mono</option><option>Di</option><option>Tri</option><option>Tetra</option><option>Penta</option><option>Hexa</option><option>Compound</option></select></div>
+  <div class="field" style="max-width:120px"><label>Pair</label><select name="pair"><option value="">All</option><option>1</option><option>2</option><option>3</option></select></div>
+  <button class="btn">Search</button></form></div>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('db');
+const f = $('#f'); fillForm(f);
+if (P('go')) {
+  loading($('#out'));
+  DB('ssr', 'primers').then(db => {
+    const id = P('ssr_id').toLowerCase(), sq = P('primer').toUpperCase().replace(/[^ACGT]/g, ''), mn = P('min_size'), mx = P('max_size'), ty = P('ssr_type'), pair = P('pair');
+    const rows = db.primers.filter(p => { const s = db.ssrById.get(p.ssr_id);
+      return (!id || p.ssr_id.toLowerCase().includes(id)) && (!sq || p.forward_primer.includes(sq) || p.reverse_primer.includes(sq)) &&
+        (mn === '' || p.product_size >= +mn) && (mx === '' || p.product_size <= +mx) && (!ty || s?.ssr_type === ty) && (!pair || p.pair_no === +pair); });
+    $('#out').innerHTML = `<div class="resbar"><h2>Primers <span class="badge">${fmt(rows.length)}</span></h2>${rows.length ? '<button class="btn btn-outline btn-sm" id="exp">&#8681; Export results (CSV)</button>' : ''}</div>` +
+      table(rows, [['SSR ID', r => linkSSR(r.ssr_id)], ['Motif', r => esc(db.ssrById.get(r.ssr_id)?.motif_repeat), 'mono'], ['Pair', r => r.pair_no, 'num'],
+        ['Forward (5′→3′)', r => r.forward_primer, 'mono'], ['Tm', r => r.fwd_tm, 'num'], ['Reverse (5′→3′)', r => r.reverse_primer, 'mono'],
+        ['Tm', r => r.rev_tm, 'num'], ['Product (bp)', r => r.product_size, 'num']]);
+    $('#exp')?.addEventListener('click', () => saveCSV('Ccaesia_primers_search.csv', rows.map(r => ({ ...r, ssr_type: db.ssrById.get(r.ssr_id)?.ssr_type, motif_repeat: db.ssrById.get(r.ssr_id)?.motif_repeat })),
+      ['ssr_id', 'ssr_type', 'motif_repeat', 'pair_no', 'forward_primer', 'fwd_tm', 'fwd_gc', 'reverse_primer', 'rev_tm', 'rev_gc', 'product_size']));
+  }).catch(e => fail($('#out'), e));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Feedback</div>
+<h1>Feedback</h1>
+<p class="lead">Suggestions, bug reports and data-validation results (e.g. polymorphic SSRs you have tested) are welcome. Your message opens as a GitHub issue (needs a free GitHub account) or as an e-mail.</p>
+<div class="card" style="max-width:820px"><form id="f">
+  <div class="form-row">
+    <div class="field"><label>Name *</label><input type="text" name="name" required></div>
+    <div class="field"><label>E-mail *</label><input type="email" name="email" required></div></div>
+  <div class="form-row" style="margin-top:12px">
+    <div class="field"><label>Institution</label><input type="text" name="institution"></div>
+    <div class="field"><label>Subject</label><select name="subject"><option>General feedback</option><option>Bug report</option><option>Data / marker validation</option><option>Collaboration</option><option>Other</option></select></div></div>
+  <div class="field" style="margin-top:12px"><label>Message *</label><textarea name="message" rows="6" required></textarea></div>
+  <div class="form-row" style="margin-top:12px">
+    <button class="btn" type="submit" data-via="issue">Submit as GitHub issue</button>
+    <button class="btn btn-outline" type="submit" data-via="mail">Send by e-mail</button></div>
+</form></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('feedback');
+let via = 'issue';
+document.querySelectorAll('[data-via]').forEach(b => b.onclick = () => via = b.dataset.via);
+$('#f').onsubmit = e => {
+  e.preventDefault(); const d = Object.fromEntries(new FormData(e.target));
+  const body = `**Name:** ${d.name}\n**E-mail:** ${d.email}\n**Institution:** ${d.institution || '-'}\n\n${d.message}`;
+  if (via === 'issue') window.open(`${SITE.repo}/issues/new?title=${enc('[' + d.subject + '] ' + d.name)}&body=${enc(body)}&labels=feedback`, '_blank', 'noopener');
+  else location.href = `mailto:${SITE.email}?subject=${enc('CcaesiaDB: ' + d.subject)}&body=${enc(body.replaceAll('**', ''))}`;
+};
+</script>
+</body>
+</html>

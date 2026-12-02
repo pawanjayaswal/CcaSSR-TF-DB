@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLAST | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › BLAST</div>
+<h1>Sequence Similarity Search (BLASTN)</h1>
+<p class="lead">Compare a nucleotide sequence (raw or FASTA) against the <i>Curcuma caesia</i> SSR/TF transcript set. The search runs in your browser (11-mer seed, ungapped extension, both strands).</p>
+<div class="card"><form id="f">
+  <div class="field"><label for="query">Query sequence</label><textarea class="seq" id="query" placeholder=">my_sequence&#10;ATGGCTAGCTAGG..."></textarea></div>
+  <div class="form-row" style="margin-top:12px">
+    <div class="field" style="max-width:200px"><label>Minimum identity %</label><select id="minid"><option>0</option><option>50</option><option selected>70</option><option>90</option></select></div>
+    <button class="btn" type="submit">Run BLAST</button>
+    <button class="btn btn-outline" type="button" id="ex">Load example</button>
+    <button class="btn btn-outline" type="reset">Clear</button></div></form></div>
+<div id="out"></div>
+<div class="alert info">For large-scale or gapped searches, use the PHP + MySQL version with NCBI BLAST+ (folder <code>php-mysql/</code> in the repository), or download the transcript FASTA and run BLAST+ locally.</div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('blast');
+const seqOf = s => s.split(/\r?\n/).filter(l => !l.startsWith('>')).join('').toUpperCase().replace(/[^ACGTN]/g, '');
+DB('transcripts').then(db => {
+  $('#ex').onclick = () => { const t = db.transcripts[0]; $('#query').value = `>example_from_${t.transcript_id}\n` + wrapSeq(t.sequence.slice(50, 350)); };
+  $('#f').onsubmit = e => {
+    e.preventDefault();
+    const q = seqOf($('#query').value), minId = +$('#minid').value, K = 11;
+    if (q.length < 30) { $('#out').innerHTML = '<div class="alert err">Please paste a nucleotide sequence of at least 30 bases.</div>'; return; }
+    if (q.length > 20000) { $('#out').innerHTML = '<div class="alert err">Query too long (max 20,000 bases).</div>'; return; }
+    const idx = {}; for (const [st, s] of [['Plus', q], ['Minus', revcomp(q)]]) { idx[st] = new Map(); for (let i = 0; i + K <= s.length; i++) { const w = s.substr(i, K); (idx[st].get(w) || idx[st].set(w, []).get(w)).push(i); } }
+    const hits = [];
+    for (const t of db.transcripts) {
+      const s = t.sequence; let best = null;
+      for (const st of ['Plus', 'Minus']) {
+        const diag = new Map();
+        for (let j = 0; j + K <= s.length; j++) { const p = idx[st].get(s.substr(j, K)); if (p) for (const i of p) diag.set(j - i, (diag.get(j - i) || 0) + 1); }
+        let d = null, n = 0; diag.forEach((v, k) => { if (v > n) { n = v; d = k; } });
+        if (n < 3) continue;
+        const qs = st === 'Plus' ? q : revcomp(q), qa = Math.max(0, -d), sa = Math.max(0, d), len = Math.min(qs.length - qa, s.length - sa);
+        let m = 0; for (let x = 0; x < len; x++) if (qs[qa + x] === s[sa + x]) m++;
+        const score = 2 * m - 3 * (len - m), ident = +(100 * m / len).toFixed(2);
+        if (!best || score > best.score) best = { t, st, ident, len, score, seeds: n,
+          qr: st === 'Plus' ? `${qa + 1}–${qa + len}` : `${qs.length - qa - len + 1}–${qs.length - qa}`, sr: `${sa + 1}–${sa + len}` };
+      }
+      if (best && best.score > 0 && best.ident >= minId) hits.push(best);
+    }
+    hits.sort((a, b) => b.score - a.score);
+    const top = hits.slice(0, 25);
+    $('#out').innerHTML = `<div class="resbar"><h2>Hits <span class="badge">${top.length}</span></h2><span class="hint">Query length ${q.length} bp</span></div>` +
+      (top.length ? table(top, [['#', (r, i) => i + 1, 'num'], ['Subject (transcript)', r => linkTr(r.t.transcript_id)], ['Annotation', r => esc(r.t.annotation)],
+        ['Identity %', r => r.ident, 'num'], ['Align. length', r => r.len, 'num'], ['Query', r => r.qr, 'mono'], ['Subject', r => r.sr, 'mono'],
+        ['Strand', r => r.st], ['Seed hits', r => r.seeds, 'num'], ['Score', r => r.score, 'num']], { paged: false }) : '<div class="alert info">No significant similarity found.</div>');
+  };
+}).catch(e => fail($('#out'), e));
+</script>
+</body>
+</html>

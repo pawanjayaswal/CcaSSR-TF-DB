@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downloads | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Download</div>
+<h1>Downloads</h1>
+<p class="lead">Raw CSV tables are the same files kept in the <a id="repolink" target="_blank" rel="noopener">GitHub repository</a> (<code>data/</code> folder). FASTA files are generated from them in your browser. Please cite CcaesiaDB when you use these data.</p>
+<div class="grid g2">
+  <div class="card"><div class="card-h">SSR markers &amp; primers</div><div id="d1"></div></div>
+  <div class="card"><div class="card-h">Transcripts &amp; annotation</div><div id="d2"></div></div>
+</div>
+<div class="grid g2">
+  <div class="card"><div class="card-h light">SSRs by repeat type</div><div id="d3"></div></div>
+  <div class="card"><div class="card-h light">Transcription factors by family</div><div id="d4"></div></div>
+</div>
+<div class="card"><div class="card-h light">SQL database files (for the PHP + MySQL version)</div><div id="d5"></div></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('download');
+$('#repolink').href = SITE.repo;
+const row = (ft, title, desc, attr) => `<div class="dl"><div><span class="ft">${ft}</span><b>${title}</b><small>${desc}</small></div><a class="btn btn-sm" ${attr}>&#8681; Download</a></div>`;
+const file = (p) => `href="${p}" download`, act = (k) => `href="#" data-act="${k}"`;
+$('#d5').innerHTML = row('SQL', 'MySQL schema', 'CREATE DATABASE / TABLE statements', file('php-mysql/sql/schema_mysql.sql')) +
+  row('SQL', 'MySQL data dump', 'INSERT statements for all tables', file('php-mysql/sql/sample_data_mysql.sql'));
+DB('transcripts', 'ssr', 'primers', 'tf', 'go_terms').then(db => {
+  const perf = db.ssr.filter(s => s.is_perfect === 1);
+  $('#d1').innerHTML = row('CSV', 'All SSR markers', `${fmt(db.ssr.length)} SSRs with type, motif, repeat and position`, file('data/ssr.csv')) +
+    row('CSV', 'Perfect SSRs only', `${fmt(perf.length)} uninterrupted repeats`, act('perfect')) +
+    row('CSV', 'SSR primer pairs', `${fmt(db.primers.length)} primer pairs (Tm, GC %, product size)`, file('data/primers.csv')) +
+    row('FASTA', 'SSR with 100 bp flanks', 'For re-designing primers with your own settings', act('flank'));
+  $('#d2').innerHTML = row('FASTA', 'SSR/TF-bearing transcripts', `${fmt(db.transcripts.length)} nucleotide sequences`, act('fasta')) +
+    row('CSV', 'Transcripts with annotation', 'Sequence, BLASTx description, Pfam and EC', file('data/transcripts.csv')) +
+    row('CSV', 'Gene Ontology annotation', `${fmt(db.go_terms.length)} transcript–GO assignments`, file('data/go_terms.csv')) +
+    row('CSV', 'Transcription factor table', `${fmt(db.tf.length)} TFs with best BLASTx hit`, file('data/tf.csv'));
+  $('#d3').innerHTML = table(countBy(db.ssr, 'ssr_type'), [['SSR type', r => r[0] + '-nucleotide'], ['Count', r => r[1], 'num'],
+    ['CSV', r => `<a class="btn btn-outline btn-sm" href="#" data-act="type" data-k="${r[0]}">Download</a>`]], { paged: false });
+  $('#d4').innerHTML = table(countBy(db.tf, 'family'), [['TF family', r => `<b>${esc(r[0])}</b>`], ['Count', r => r[1], 'num'],
+    ['FASTA', r => `<a class="btn btn-outline btn-sm" href="#" data-act="tffa" data-k="${esc(r[0])}">FASTA</a>`],
+    ['CSV', r => `<a class="btn btn-outline btn-sm" href="#" data-act="tfcsv" data-k="${esc(r[0])}">CSV</a>`]], { paged: false });
+  document.body.addEventListener('click', e => {
+    const b = e.target.closest('[data-act]'); if (!b) return; e.preventDefault(); const k = b.dataset.k;
+    const tfCols = ['tf_id', 'transcript_id', 'family', 'best_hit', 'hit_species', 'evalue', 'identity', 'length'];
+    ({
+      perfect: () => saveCSV('Ccaesia_perfect_SSR.csv', withAnnot(db, perf), SSR_COLS),
+      type: () => saveCSV(`Ccaesia_SSR_${k}.csv`, withAnnot(db, db.ssr.filter(s => s.ssr_type === k)), SSR_COLS),
+      fasta: () => saveFASTA('Ccaesia_SSR_TF_transcripts.fasta', db.transcripts.map(t => [`${t.transcript_id} ${t.annotation}`, t.sequence])),
+      flank: () => saveFASTA('Ccaesia_SSR_flanking_100bp.fasta', db.ssr.map(s => { const sq = db.trById.get(s.transcript_id).sequence, a = Math.max(0, s.start_pos - 101);
+        return [`${s.ssr_id} ${s.motif_repeat} flank100`, sq.slice(a, s.end_pos + 100)]; })),
+      tffa: () => saveFASTA(`Ccaesia_TF_${k.replace(/\W/g, '_')}.fasta`, db.tf.filter(t => t.family === k).map(t => [`${t.tf_id}|${t.transcript_id}|${t.family}|${t.best_hit}`, db.trById.get(t.transcript_id)?.sequence || ''])),
+      tfcsv: () => saveCSV(`Ccaesia_TF_${k.replace(/\W/g, '_')}.csv`, db.tf.filter(t => t.family === k), tfCols),
+    })[b.dataset.act]?.();
+  });
+}).catch(e => fail($('#d1'), e));
+</script>
+</body>
+</html>

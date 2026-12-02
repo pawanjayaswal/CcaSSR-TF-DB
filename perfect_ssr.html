@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfect SSR Search | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Database › Perfect SSR Search</div>
+<h1>Perfect SSR Search</h1>
+<p class="lead">Perfect SSRs are uninterrupted tandem repeats of one motif, e.g. <code>(AG)<sub>8</sub></code>. They are usually the most polymorphic and are preferred for marker development. Di- to hexa-nucleotide perfect repeats are listed, longest first.</p>
+<div class="card"><form id="f" class="form-row">
+  <div class="field"><label>Repeat type</label><select name="ssr_type" id="ptype"><option value="">All (di–hexa)</option></select></div>
+  <div class="field"><label>Motif (optional)</label><input type="text" name="motif" placeholder="e.g. GA"></div>
+  <div class="field" style="max-width:150px"><label>Min repeats</label><input type="number" name="min_rep" min="1"></div>
+  <button class="btn">Search</button></form></div>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('db');
+const f = $('#f'); loading($('#out'));
+DB('transcripts', 'ssr').then(db => {
+  const T = ['Di', 'Tri', 'Tetra', 'Penta', 'Hexa'], perf = db.ssr.filter(s => s.is_perfect === 1 && T.includes(s.ssr_type));
+  $('#ptype').innerHTML += T.map(t => `<option value="${t}">${t}-nucleotide (${perf.filter(s => s.ssr_type === t).length})</option>`).join('');
+  fillForm(f);
+  const fl = { ...Object.fromEntries(params()), perfect: 1 };
+  const rows = filterSSR({ ...db, ssr: perf }, fl).sort((a, b) => b.repeat_count - a.repeat_count || a.ssr_id.localeCompare(b.ssr_id));
+  $('#out').innerHTML = `<div class="resbar"><h2>Perfect SSRs <span class="badge">${fmt(rows.length)}</span></h2><button class="btn btn-outline btn-sm" id="exp">&#8681; Export results (CSV)</button></div>` +
+    table(rows, [['SSR ID', r => linkSSR(r.ssr_id)], ['Transcript ID', r => linkTr(r.transcript_id)], ['Type', r => r.ssr_type],
+      ['Motif', r => r.motif, 'mono'], ['Motif (repeat)', r => esc(r.motif_repeat), 'mono'], ['Repeats', r => r.repeat_count, 'num'],
+      ['Length', r => r.ssr_length, 'num'], ['Annotation', r => esc(db.trById.get(r.transcript_id)?.annotation)]]);
+  $('#exp').onclick = () => saveCSV('Ccaesia_perfect_SSR.csv', withAnnot(db, rows), SSR_COLS);
+}).catch(e => fail($('#out'), e));
+</script>
+</body>
+</html>

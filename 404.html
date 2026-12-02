@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<h1>Page not found</h1>
+<div class="alert info">The page you requested does not exist. Note: the old <code>.php</code> addresses are now <code>.html</code> pages, for example <a href="ssr_search.html">ssr_search.html</a>.</div>
+<p><a class="btn" href="index.html">Go to the home page</a></p>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('');
+// Redirect old PHP links (e.g. /ssr.php?id=X) to the matching HTML page
+const m = location.pathname.match(/([\w-]+)\.php$/);
+if (m) location.replace(location.pathname.replace(/[\w-]+\.php$/, m[1] + '.html') + location.search + location.hash);
+</script>
+</body>
+</html>

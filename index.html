@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<section class="hero">
+  <figure class="hero-fig">
+    <img src="assets/img/curcuma_caesia.jpg" alt="Curcuma caesia (black turmeric) in bloom: pink coma bracts with yellow flowers above leaves with a dark purple midrib">
+    <figcaption><i>Curcuma caesia</i> Roxb. in flower: pink coma bracts, yellow labellum and the characteristic purple-banded leaf midrib. Photo &copy; thinkinglaymen.org.in</figcaption>
+  </figure>
+  <div class="hero-text"><div class="card">
+    <div class="card-h">Welcome to CcaesiaDB</div>
+    <p class="lead"><b>CcaesiaDB</b> is a web database of <b>transcriptome-derived simple sequence repeat (SSR) markers</b>, <b>primer pairs</b>,
+      and <b>transcription factors (TFs)</b> of <i>Curcuma caesia</i> (black turmeric), a threatened medicinal and aromatic rhizomatous herb of the Zingiberaceae.</p>
+    <p>The resource supports genetic diversity analysis, germplasm characterisation, linkage mapping and marker-assisted selection, and offers candidate regulators of the curcuminoid and terpenoid pathways.</p>
+    <table class="taxon">
+      <tr><td>Kingdom</td><td>Plantae</td></tr>
+      <tr><td>Order / Family</td><td>Zingiberales / Zingiberaceae</td></tr>
+      <tr><td>Genus / Species</td><td><i>Curcuma caesia</i> Roxb.</td></tr>
+      <tr><td>Common names</td><td>Black turmeric, Kali haldi, Kala haldi</td></tr>
+      <tr><td>Distribution (India)</td><td>NE India, West Bengal, Odisha, Bihar, Madhya Pradesh, Kerala</td></tr>
+    </table>
+  </div></div>
+</section>
+<section class="grid g4" id="stats" style="margin-bottom:24px"></section>
+<section class="grid g3" style="margin-bottom:24px">
+  <a class="tile" href="ssr_search.html"><div class="ic">SSR</div><h3>SSR Search</h3><p>Search by SSR ID, repeat type, motif, annotation keyword, or motif + repeat number.</p></a>
+  <a class="tile" href="primer_search.html"><div class="ic">5′3′</div><h3>Primer Search</h3><p>Three Primer3-designed pairs per marker with Tm, GC% and expected product size.</p></a>
+  <a class="tile" href="tf.html"><div class="ic">TF</div><h3>Transcription Factors</h3><p>Browse MYB, bHLH, WRKY, NAC, AP2/ERF, bZIP and more, with best BLAST hit.</p></a>
+  <a class="tile" href="go_search.html"><div class="ic">GO</div><h3>GO Search</h3><p>Find transcripts by GO ID or keyword across BP, MF and CC classes.</p></a>
+  <a class="tile" href="blast.html"><div class="ic">≈</div><h3>BLAST</h3><p>Compare your nucleotide sequence against <i>C. caesia</i> transcripts.</p></a>
+  <a class="tile" href="downloads.html"><div class="ic">⇩</div><h3>Downloads</h3><p>SSR tables, primer lists, TF FASTA by family and GO annotations.</p></a>
+</section>
+<section class="grid g2">
+  <div class="card"><div class="card-h light">About the plant</div>
+    <p><i>Curcuma caesia</i> is a perennial herb with a bluish-black rhizome that carries a strong camphoraceous aroma. Its rhizome is used in traditional medicine for asthma, bronchitis, wounds, inflammation and gastric complaints, and its essential oil is rich in camphor, ar-turmerone, ar-curcumene and 1,8-cineole.</p>
+    <p>The species is listed as threatened owing to over-harvesting and habitat loss. Genic (transcript) SSRs are co-dominant, reproducible and transferable across related <i>Curcuma</i> species, making them well suited to germplasm conservation.</p></div>
+  <div class="card"><div class="card-h light">SSR repeat-type distribution</div><div id="typebars"></div>
+    <p class="hint">More charts on the <a href="statistics.html">Statistics</a> page.</p></div>
+</section>
+<div class="card"><div class="card-h light">Pipeline used to build the database</div>
+  <ol class="steps">
+    <li><b>RNA-Seq &amp; assembly</b>: Illumina paired-end reads, quality-filtered (Trimmomatic) and <i>de novo</i> assembled (Trinity); redundancy removed (CD-HIT-EST).</li>
+    <li><b>SSR mining</b>: MISA with thresholds mono ≥10, di ≥6, tri–hexa ≥5 repeats; compound SSRs defined by ≤100 bp interruption.</li>
+    <li><b>Primer design</b>: Primer3 (18–24 nt, Tm 55–65 °C, GC 40–60%, product 100–300 bp); three pairs per SSR.</li>
+    <li><b>Transcription factors</b>: iTAK / PlantTFDB family assignment with BLASTx confirmation.</li>
+    <li><b>Annotation</b>: BLASTx (NR, Swiss-Prot), Pfam domains, EC numbers and Gene Ontology (Blast2GO).</li>
+    <li><b>Database</b>: data kept as CSV in this GitHub repository; searched in the browser on GitHub Pages, or loaded into MySQL with the PHP version.</li>
+  </ol></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('about');
+DB('transcripts', 'ssr', 'primers', 'tf').then(db => {
+  const perf = db.ssr.filter(s => s.is_perfect === 1).length, fam = new Set(db.tf.map(t => t.family)).size;
+  $('#stats').innerHTML = [[db.transcripts.length, 'SSR / TF-bearing transcripts'], [db.ssr.length, `SSR markers (${fmt(perf)} perfect)`],
+    [db.primers.length, 'Primer pairs (3 per SSR)'], [db.tf.length, `Transcription factors in ${fam} families`]]
+    .map(([n, l]) => `<div class="stat"><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
+  $('#typebars').innerHTML = bars(countBy(db.ssr, s => s.ssr_type + '-nucleotide'), 150);
+}).catch(e => fail($('#stats'), e));
+</script>
+</body>
+</html>

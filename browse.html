@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browse Transcripts | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Database › Browse Transcripts</div>
+<h1>Browse Transcripts</h1>
+<div class="card"><form id="f" class="form-row">
+  <div class="field"><label>Filter by ID, annotation or Pfam</label><input type="text" name="kw" placeholder="e.g. synthase, PF00067"></div>
+  <label class="chk"><input type="checkbox" name="ec" value="1"> Enzymes only (has EC)</label>
+  <button class="btn">Apply</button></form></div>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('db');
+fillForm($('#f')); loading($('#out'));
+DB('transcripts', 'ssr', 'tf').then(db => {
+  const nssr = Object.fromEntries(countBy(db.ssr, 'transcript_id')), tfm = new Map(db.tf.map(t => [t.transcript_id, t.family]));
+  const kw = P('kw').toLowerCase(), ec = P('ec') === '1', sort = P('sort', 'transcript_id'), dir = P('dir') === 'desc' ? -1 : 1;
+  let rows = db.transcripts.map(t => ({ ...t, nssr: nssr[t.transcript_id] || 0, tf: tfm.get(t.transcript_id) || '' }))
+    .filter(t => (!kw || [t.transcript_id, t.annotation, t.pfam].some(v => v.toLowerCase().includes(kw))) && (!ec || (t.ec_number && t.ec_number !== '-')));
+  if (['transcript_id', 'length', 'gc_content', 'nssr'].includes(sort)) rows.sort((a, b) => (a[sort] > b[sort] ? 1 : a[sort] < b[sort] ? -1 : 0) * dir);
+  const sl = (c, l) => { const q = params(); q.set('sort', c); q.set('dir', sort === c && dir === 1 ? 'desc' : 'asc'); q.delete('page'); return `<a style="color:#fff" href="?${q}">${l} &#8597;</a>`; };
+  $('#out').innerHTML = `<div class="resbar"><h2>Transcripts <span class="badge">${fmt(rows.length)}</span></h2></div>` + table(rows, [
+    [sl('transcript_id', 'Transcript ID'), r => linkTr(r.transcript_id)], [sl('length', 'Length'), r => r.length, 'num'], [sl('gc_content', 'GC %'), r => r.gc_content, 'num'],
+    ['Annotation', r => esc(r.annotation)], ['Pfam', r => esc(r.pfam), 'mono'], ['EC', r => esc(r.ec_number), 'mono'], [sl('nssr', 'SSRs'), r => r.nssr, 'num'],
+    ['TF', r => r.tf ? `<span class="badge">${esc(r.tf)}</span>` : '']]);
+}).catch(e => fail($('#out'), e));
+</script>
+</body>
+</html>

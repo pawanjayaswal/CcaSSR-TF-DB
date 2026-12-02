@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GO Search | CcaesiaDB</title>
+<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap main">
+<div class="crumbs">Home › Database › GO Search</div>
+<h1>Gene Ontology Search</h1>
+<p class="lead">Find transcripts by GO accession or functional keyword, optionally restricted to Biological Process (BP), Molecular Function (MF) or Cellular Component (CC).</p>
+<div class="card"><form id="f" class="form-row"><input type="hidden" name="go" value="1">
+  <div class="field"><label>GO ID</label><input type="text" name="go_id" placeholder="GO:0016114"></div>
+  <div class="field"><label>Functional keyword</label><input type="text" name="term" placeholder="e.g. terpenoid, stress, transcription"></div>
+  <div class="field" style="max-width:220px"><label>GO class</label><select name="cls"><option value="">All</option><option value="BP">Biological Process</option><option value="MF">Molecular Function</option><option value="CC">Cellular Component</option></select></div>
+  <button class="btn">Search</button></form>
+  <p class="hint" style="margin-bottom:0" id="popular"></p></div>
+<div id="out"></div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/core.js"></script>
+<script>
+layout('db');
+fillForm($('#f'));
+DB('transcripts', 'go_terms').then(db => {
+  const uniq = new Map(); db.go_terms.forEach(g => { const k = g.go_id; if (!uniq.has(k)) uniq.set(k, { ...g, s: new Set() }); uniq.get(k).s.add(g.transcript_id); });
+  $('#popular').innerHTML = 'Popular terms: ' + [...uniq.values()].sort((a, b) => b.s.size - a.s.size).slice(0, 12)
+    .map(g => `<a class="badge" style="margin:2px" href="?go=1&go_id=${enc(g.go_id)}">${esc(g.go_term)} (${g.s.size})</a>`).join('');
+  if (!P('go')) return;
+  const id = P('go_id').toUpperCase(), term = P('term').toLowerCase(), cls = P('cls');
+  const rows = db.go_terms.filter(g => (!id || g.go_id === id) && (!term || g.go_term.toLowerCase().includes(term)) && (!cls || g.go_class === cls))
+    .sort((a, b) => a.go_id.localeCompare(b.go_id) || a.transcript_id.localeCompare(b.transcript_id));
+  $('#out').innerHTML = `<div class="resbar"><h2>Matching annotations <span class="badge">${fmt(rows.length)}</span></h2>${rows.length ? '<button class="btn btn-outline btn-sm" id="exp">&#8681; Export results (CSV)</button>' : ''}</div>` +
+    table(rows, [['Transcript ID', r => linkTr(r.transcript_id)], ['GO ID', r => r.go_id, 'mono'], ['GO term', r => esc(r.go_term)],
+      ['Class', r => `<span class="badge">${r.go_class}</span>`], ['Annotation', r => esc(db.trById.get(r.transcript_id)?.annotation)], ['Length', r => db.trById.get(r.transcript_id)?.length, 'num']]);
+  $('#exp')?.addEventListener('click', () => saveCSV('Ccaesia_GO_search.csv', rows, ['transcript_id', 'go_id', 'go_term', 'go_class']));
+}).catch(e => fail($('#out'), e));
+</script>
+</body>
+</html>
