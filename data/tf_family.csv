@@ -1,0 +1,55 @@
+﻿family,description
+AP2,"APETALA2 subfamily of the AP2/ERF superfamily with two tandem AP2 DNA-binding domains; regulates flower development, seed development, floral organ identity and meristem maintenance."
+ARF,Auxin Response Factors; contain an N-terminal B3-type DNA-binding domain that binds auxin-response elements (TGTCTC) and mediate auxin-responsive gene expression in growth and development.
+ARR-B,Type-B Arabidopsis Response Regulators with a receiver domain and a GARP (Myb-like) DNA-binding domain; act as positive regulators in cytokinin two-component signalling.
+B3,"Plant-specific family defined by the B3 DNA-binding domain (includes ABI3/VP1, LAV, REM groups); involved in seed maturation, dormancy, flowering and hormone responses."
+BBR-BPC,"Barley B Recombinant / Basic PentaCysteine proteins that bind GAGA-repeat (GA/TC) motifs; regulate homeotic and developmental genes, including ovule and seed development."
+BES1,BRI1-EMS-SUPPRESSOR 1/BZR family; key transcription factors of brassinosteroid signalling that bind E-box and BRRE elements to regulate growth and stress responses.
+bHLH,"Basic helix-loop-helix proteins that bind E-box (CANNTG) motifs as dimers; regulate anthocyanin and secondary metabolism, light and hormone signalling, iron homeostasis and stress responses."
+bZIP,"Basic leucine zipper proteins binding ACGT-core elements (G-box, ABRE); regulate ABA signalling, abiotic stress tolerance, pathogen defence, light signalling and seed maturation."
+C2H2,"Cys2/His2-type zinc finger proteins; one of the largest plant TF families, involved in flower and trichome development and tolerance to drought, salt and cold stress."
+C3H,"CCCH-type zinc finger proteins that bind DNA or RNA; regulate RNA processing, embryogenesis, flowering and responses to abiotic and biotic stress."
+CAMTA,"Calmodulin-binding transcription activators with a CG-1 DNA-binding domain; link Ca2+/calmodulin signalling to cold, drought, wounding and pathogen responses."
+CO-like,CONSTANS-like proteins with B-box zinc fingers and a CCT domain; regulate photoperiodic flowering and light-dependent development.
+CPP,"Cysteine-rich polycomb-like proteins with two Cys-rich (CXC) domains; involved in cell division control, reproductive development and nodule gene regulation."
+DBB,"Double B-box zinc finger proteins (BBX subgroup lacking a CCT domain); regulate photomorphogenesis, light signalling and shade avoidance."
+Dof,"DNA-binding with One Finger proteins; plant-specific single C2C2 zinc finger binding AAAG motifs; regulate carbon/nitrogen metabolism, seed germination, flowering and stress responses."
+E2F/DP,"E2F and dimerisation partner (DP) proteins that bind E2F sites (TTTCCCGC); control cell-cycle progression, DNA replication and endoreduplication."
+EIL,"ETHYLENE INSENSITIVE3 and EIN3-like proteins; master transcription factors of ethylene signalling, regulating fruit ripening, senescence and stress/defence responses."
+ERF,"Ethylene-Responsive Factors (ERF and DREB subfamilies) with a single AP2/ERF domain binding GCC-box or DRE/CRT elements; regulate ethylene/jasmonate signalling, pathogen defence and drought, salt and cold tolerance."
+FAR1,"FAR-RED IMPAIRED RESPONSE1 family, derived from transposases; positive regulators of phytochrome A-mediated far-red light signalling and other developmental processes."
+G2-like,"GOLDEN2-like GARP proteins with a Myb-related DNA-binding domain; regulate chloroplast development, photosynthesis gene expression and phosphate responses."
+GATA,"Type IV zinc finger proteins binding (A/T)GATA(A/G) motifs; regulate light-responsive and nitrate-responsive gene expression, chlorophyll synthesis and development."
+GeBP,"GLABROUS1 enhancer-binding proteins; plant-specific family with a central DNA-binding domain, involved in trichome initiation, cytokinin responses and stress responses."
+GRAS,"Named after GAI, RGA and SCR; plant-specific proteins with a conserved C-terminal GRAS domain; regulate gibberellin signalling (DELLA), root radial patterning, meristem maintenance and symbiosis."
+GRF,"Growth-Regulating Factors with QLQ and WRC domains; control cell proliferation and leaf, stem and root growth, often together with GIF cofactors and miR396."
+HB-other,"Homeobox proteins not placed in the HD-ZIP, TALE or WOX classes (e.g. PHD, PINTOX, SAWADEE, NDX groups); regulate diverse developmental processes."
+HD-ZIP,"Homeodomain–leucine zipper proteins (classes I–IV), unique to plants; regulate responses to drought and light, vascular and leaf development, and epidermal cell fate."
+HRT-like,"Hordeum Repressor of Transcription-like zinc finger proteins; act as transcriptional repressors, originally of gibberellin-regulated α-amylase genes in cereal aleurone."
+HSF,"Heat Shock Factors binding heat shock elements (nGAAnnTTCn); master regulators of heat shock protein expression and thermotolerance, also involved in other abiotic stresses."
+LBD,"LATERAL ORGAN BOUNDARIES Domain proteins with a conserved LOB domain; regulate lateral organ development, lateral root formation and nitrogen/anthocyanin metabolism."
+LSD,"LESION SIMULATING DISEASE zinc finger proteins; negative regulators of programmed cell death, hypersensitive response and oxidative stress signalling."
+MIKC_MADS,"Type II MADS-box proteins with MADS, Intervening, Keratin-like and C-terminal domains; control floral organ identity (ABCDE model), flowering time and fruit development."
+M-type_MADS,"Type I MADS-box proteins lacking the K domain; mainly involved in female gametophyte, endosperm and seed development."
+MYB,"Proteins with one to four MYB repeats (largest group R2R3-MYB); regulate phenylpropanoid, flavonoid and anthocyanin biosynthesis, cell fate, development and biotic/abiotic stress responses."
+NAC,"NAM, ATAF1/2 and CUC2 proteins; plant-specific family with an N-terminal NAC domain; regulate senescence, secondary cell wall formation, fruit ripening and drought/salt tolerance."
+NF-X1,"Nuclear Factor X1-type zinc finger proteins; involved in growth and tolerance to salt, drought and pathogen stress."
+NF-YA,"Nuclear Factor Y subunit A; with NF-YB and NF-YC forms the heterotrimeric complex binding CCAAT boxes; regulates flowering, root development, nodulation and drought tolerance."
+NF-YB,"Nuclear Factor Y subunit B (histone-fold domain); part of the CCAAT-binding complex; regulates embryogenesis, flowering, photosynthesis and drought tolerance."
+NF-YC,"Nuclear Factor Y subunit C (histone-fold domain); partners NF-YB in the CCAAT-binding complex; regulates flowering time, ABA signalling and stress responses."
+Nin-like,NODULE INCEPTION-like proteins with an RWP-RK DNA-binding domain and a PB1 domain; regulate nitrate signalling and root nodule symbiosis.
+RAV,"Related to ABI3/VP1 proteins carrying both an AP2/ERF and a B3 domain; regulate flowering, leaf senescence, brassinosteroid and stress responses."
+S1Fa-like,Small (about 70 amino acid) DNA-binding proteins conserved in monocots and dicots; bind a negative cis-element and repress gene expression in roots and etiolated seedlings.
+SAP,"STERILE APETALA proteins; regulate inflorescence, flower and ovule development and organ size."
+SBP,"SQUAMOSA Promoter-Binding proteins with a zinc-finger SBP domain binding GTAC motifs; regulate phase change, flowering, fruit development and copper homeostasis; many are miR156 targets."
+SRS,"SHI-Related Sequence proteins (SHORT INTERNODES/STYLISH) with a RING-like zinc finger; regulate gynoecium and style development, auxin biosynthesis and gibberellin responses."
+STAT,"Plant proteins with a STAT-like DNA-binding domain upstream of an SH2 domain, considered orthologous to metazoan STATs; few members per species and function largely uncharacterised."
+TALE,Three Amino acid Loop Extension homeobox proteins (KNOX and BEL classes); maintain shoot apical meristem activity and regulate leaf shape and inflorescence architecture.
+TCP,"TB1, CYC and PCF; plant-specific bHLH-like TCP domain proteins (class I and II) that control cell proliferation, leaf development, branching and flower symmetry."
+Trihelix,"GT factors with a trihelix (helix-loop-helix-loop-helix) DNA-binding domain binding GT elements; regulate light-responsive genes, development and abiotic stress responses."
+VOZ,"Vascular plant One Zinc finger proteins; regulate flowering time (phytochrome B signalling) and responses to cold, drought and pathogens."
+Whirly,"Single-stranded DNA-binding proteins with a 'whirligig' structure, located in nucleus, chloroplasts and mitochondria; regulate defence genes, telomere and organelle genome stability."
+WOX,WUSCHEL-related homeobox proteins; maintain stem-cell niches in shoot and root meristems and regulate embryo patterning and organ development.
+WRKY,"Proteins with the conserved WRKYGQK heptapeptide and a zinc finger that bind W-box (TTGACC/T) elements; key regulators of pathogen defence, senescence and abiotic stress responses."
+YABBY,Plant-specific proteins with a C2C2 zinc finger and a YABBY (HMG-like) domain; specify abaxial cell fate in lateral organs and regulate carpel and leaf development.
+ZF-HD,"Zinc finger–homeodomain proteins; regulate floral development and responses to drought, salt and ABA."
