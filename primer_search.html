@@ -15,14 +15,14 @@
 <main class="wrap main">
 <div class="crumbs">Home › Database › Primer Search</div>
 <h1>SSR Primer Search</h1>
-<p class="lead">Three primer pairs were designed for each SSR. Filter by SSR ID, primer sequence, expected amplicon size or repeat type.</p>
+<p class="lead">Up to five primer pairs were designed for each SSR. Filter by SSR ID, primer sequence, expected amplicon size or repeat type.</p>
 <div class="card"><form id="f" class="form-row"><input type="hidden" name="go" value="1">
-  <div class="field"><label>SSR ID</label><input type="text" name="ssr_id" placeholder="CcaSSR_000001"></div>
+  <div class="field"><label>SSR ID</label><input type="text" name="ssr_id" placeholder="NODE_484_length_451"></div>
   <div class="field"><label>Primer sequence contains</label><input type="text" name="primer" placeholder="e.g. GCTAG"></div>
   <div class="field" style="max-width:130px"><label>Min product</label><input type="number" name="min_size" placeholder="100"></div>
   <div class="field" style="max-width:130px"><label>Max product</label><input type="number" name="max_size" placeholder="300"></div>
   <div class="field" style="max-width:150px"><label>SSR type</label><select name="ssr_type"><option value="">Any</option><option>Mono</option><option>Di</option><option>Tri</option><option>Tetra</option><option>Penta</option><option>Hexa</option><option>Compound</option></select></div>
-  <div class="field" style="max-width:120px"><label>Pair</label><select name="pair"><option value="">All</option><option>1</option><option>2</option><option>3</option></select></div>
+  <div class="field" style="max-width:120px"><label>Pair</label><select name="pair"><option value="">All</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
   <button class="btn">Search</button></form></div>
 <div id="out"></div>
 </main>

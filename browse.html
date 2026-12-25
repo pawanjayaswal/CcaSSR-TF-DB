@@ -30,12 +30,12 @@ DB('transcripts', 'ssr', 'tf').then(db => {
   const nssr = Object.fromEntries(countBy(db.ssr, 'transcript_id')), tfm = new Map(db.tf.map(t => [t.transcript_id, t.family]));
   const kw = P('kw').toLowerCase(), ec = P('ec') === '1', sort = P('sort', 'transcript_id'), dir = P('dir') === 'desc' ? -1 : 1;
   let rows = db.transcripts.map(t => ({ ...t, nssr: nssr[t.transcript_id] || 0, tf: tfm.get(t.transcript_id) || '' }))
-    .filter(t => (!kw || [t.transcript_id, t.annotation, t.pfam].some(v => v.toLowerCase().includes(kw))) && (!ec || (t.ec_number && t.ec_number !== '-')));
+    .filter(t => (!kw || [t.transcript_id, t.annotation].some(v => v.toLowerCase().includes(kw))) && (!ec || (t.ec_number && t.ec_number !== '-')));
   if (['transcript_id', 'length', 'gc_content', 'nssr'].includes(sort)) rows.sort((a, b) => (a[sort] > b[sort] ? 1 : a[sort] < b[sort] ? -1 : 0) * dir);
   const sl = (c, l) => { const q = params(); q.set('sort', c); q.set('dir', sort === c && dir === 1 ? 'desc' : 'asc'); q.delete('page'); return `<a style="color:#fff" href="?${q}">${l} &#8597;</a>`; };
   $('#out').innerHTML = `<div class="resbar"><h2>Transcripts <span class="badge">${fmt(rows.length)}</span></h2></div>` + table(rows, [
     [sl('transcript_id', 'Transcript ID'), r => linkTr(r.transcript_id)], [sl('length', 'Length'), r => r.length, 'num'], [sl('gc_content', 'GC %'), r => r.gc_content, 'num'],
-    ['Annotation', r => esc(r.annotation)], ['Pfam', r => esc(r.pfam), 'mono'], ['EC', r => esc(r.ec_number), 'mono'], [sl('nssr', 'SSRs'), r => r.nssr, 'num'],
+    ['Annotation', r => esc(r.annotation)], ['EC', r => esc(r.ec_number), 'mono'], [sl('nssr', 'SSRs'), r => r.nssr, 'num'],
     ['TF', r => r.tf ? `<span class="badge">${esc(r.tf)}</span>` : '']]);
 }).catch(e => fail($('#out'), e));
 </script>

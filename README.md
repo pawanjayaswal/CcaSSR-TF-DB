@@ -1,18 +1,15 @@
-# SSR-Marker-Information-Cca
+# CcaSSR-TF-DB
 
 ## CcaesiaDB: *Curcuma caesia* Transcriptome SSR & Transcription Factor Database
 
-[![Website](https://img.shields.io/badge/Website-GitHub%20Pages-0b4fa8)](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/)
+[![Website](https://img.shields.io/badge/Website-GitHub%20Pages-0b4fa8)](https://pawanjayaswal.github.io/CcaSSR-TF-DB/)
 [![Data](https://img.shields.io/badge/Data-CSV-1565c0)](data/)
 
-**Live database:** https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/
+**Live database:** https://pawanjayaswal.github.io/CcaSSR-TF-DB/
 
 A web resource of transcriptome-derived **simple sequence repeat (SSR) markers**, **primer pairs**,
 **transcription factors (TFs)** and **Gene Ontology** annotation of *Curcuma caesia* Roxb. (black turmeric).
 
-> **Note:** the CSV files in `data/` currently contain **synthetic demo data** so that the site works.
-> Replace them with the real MISA / Primer3 / iTAK / Blast2GO results before citing the database
-> (see [Updating the data](#updating-the-data)).
 
 ---
 
@@ -20,29 +17,29 @@ A web resource of transcriptome-derived **simple sequence repeat (SSR) markers**
 
 | Page | Link |
 |---|---|
-| About (home) | [index.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/) |
-| SSR Search | [ssr_search.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/ssr_search.html) |
-| Perfect SSR Search | [perfect_ssr.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/perfect_ssr.html) |
-| Primer Search | [primer_search.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/primer_search.html) |
-| Transcription Factors | [tf.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/tf.html) |
-| GO Search | [go_search.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/go_search.html) |
-| Browse Transcripts | [browse.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/browse.html) |
-| Statistics | [statistics.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/statistics.html) |
-| BLAST | [blast.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/blast.html) |
-| Tutorial | [tutorial.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/tutorial.html) |
-| Download | [downloads.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/downloads.html) |
-| Feedback | [feedback.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/feedback.html) |
-| Links · Team · Contact Us | [links.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/links.html) · [team.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/team.html) · [contact.html](https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/contact.html) |
+| About (home) | [index.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/) |
+| SSR Search | [ssr_search.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/ssr_search.html) |
+| Perfect SSR Search | [perfect_ssr.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/perfect_ssr.html) |
+| Primer Search | [primer_search.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/primer_search.html) |
+| Transcription Factors | [tf.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/tf.html) |
+| GO Search | [go_search.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/go_search.html) |
+| Browse Transcripts | [browse.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/browse.html) |
+| Statistics | [statistics.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/statistics.html) |
+| BLAST | [blast.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/blast.html) |
+| Tutorial | [tutorial.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/tutorial.html) |
+| Download | [downloads.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/downloads.html) |
+| Feedback | [feedback.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/feedback.html) |
+| Links · Team · Contact Us | [links.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/links.html) · [team.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/team.html) · [contact.html](https://pawanjayaswal.github.io/CcaSSR-TF-DB/contact.html) |
 
 Record pages use stable, shareable addresses, for example
-`ssr.html?id=CcaSSR_000003`, `transcript.html?id=CcaTr_000001`, `tf.html?family=MYB`.
+`ssr.html?id=NODE_484_length_451_cov_24.251323_SSR3`, `transcript.html?id=NODE_484_length_451_cov_24.251323`, `tf.html?family=MYB`.
 
 ---
 
 ### Repository structure
 
 ```
-SSR-Marker-Information-Cca/
+CcaSSR-TF-DB/
 ├── index.html … contact.html   Static website pages (served by GitHub Pages)
 ├── 404.html                     Not-found page; redirects old *.php links to *.html
 ├── assets/
@@ -72,7 +69,7 @@ Both versions read the **same `data/` folder**, so updating the CSV files update
 1. Repository **Settings → Pages**.
 2. **Source:** *Deploy from a branch* → Branch **`main`**, folder **`/ (root)`** → **Save**.
 3. After about a minute the site is live at
-   **https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/**
+   **https://pawanjayaswal.github.io/CcaSSR-TF-DB/**
 4. Optional: on the repository home page, click the ⚙ next to **About** and tick
    *Use your GitHub Pages website* so the link appears at the top of the repository.
 
@@ -82,9 +79,10 @@ The file `.nojekyll` makes GitHub serve the files exactly as they are.
 
 ### Updating the data
 
-1. Prepare CSV files with exactly the column headers listed above (UTF-8, comma-separated).
-2. Replace the matching files in `data/` (on GitHub: open `data/` → *Add file → Upload files*).
-3. Commit. GitHub Pages republishes automatically; searches, statistics and downloads update on their own.
+1. Put the raw result files in one folder: `transcripts.csv`, `ssr.csv`, `primers.csv`, `goterms.csv`, `tf.csv`, `tf_family.csv`.
+2. Run `python3 tools/build_data.py <that folder>`. It checks the IDs and rebuilds everything in `data/`,
+   including `transcripts_index.csv` and `data/seq/`, which the web pages read.
+3. Commit and push with git (`transcripts.csv` is over GitHub's 25 MB browser-upload limit).
 
 Tool mapping: MISA `.misa` → `ssr.csv` · Primer3 → `primers.csv` · iTAK / PlantTFDB → `tf.csv`
 · Blast2GO → `go_terms.csv` · BLASTx / Pfam / EC → `transcripts.csv`.
@@ -95,7 +93,7 @@ Tool mapping: MISA `.misa` → `ssr.csv` · Primer3 → `primers.csv` · iTAK / 
 
 **Static site** (browsers block CSV loading from `file://`, so use a small web server):
 ```bash
-cd SSR-Marker-Information-Cca
+cd CcaSSR-TF-DB
 python -m http.server 8000
 # open http://localhost:8000
 ```
@@ -103,8 +101,8 @@ python -m http.server 8000
 **PHP + MySQL version** (XAMPP / LAMP, PHP 7.4+ with pdo_mysql):
 1. Copy the whole repository folder into `htdocs/` (keep `data/` next to `php-mysql/`).
 2. Edit `php-mysql/config.php` (DB user / password, **change `ADMIN_PASSWORD`**).
-3. Open `http://localhost/SSR-Marker-Information-Cca/php-mysql/install.php` and click *Install now*.
-4. Open `http://localhost/SSR-Marker-Information-Cca/php-mysql/`; then delete `install.php`.
+3. Open `http://localhost/CcaSSR-TF-DB/php-mysql/install.php` and click *Install now*.
+4. Open `http://localhost/CcaSSR-TF-DB/php-mysql/`; then delete `install.php`.
 
 Zero-setup PHP demo without MySQL:
 `cd php-mysql && CCA_DB_DRIVER=sqlite php install.php && CCA_DB_DRIVER=sqlite php -S localhost:8080`

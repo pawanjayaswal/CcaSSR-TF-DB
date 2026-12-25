@@ -6,8 +6,8 @@
 const SITE = {
   name: 'CcaesiaDB',
   title: 'Curcuma caesia Transcriptome SSR & Transcription Factor Database',
-  repo: 'https://github.com/pawanjayaswal/SSR-Marker-Information-Cca',
-  pages: 'https://pawanjayaswal.github.io/SSR-Marker-Information-Cca/',
+  repo: 'https://github.com/pawanjayaswal/CcaSSR-TF-DB',
+  pages: 'https://pawanjayaswal.github.io/CcaSSR-TF-DB/',
   email: 'ccaesiadb@example.org',          // change to the real contact e-mail
   perPage: 25,
 };
@@ -48,10 +48,24 @@ function loadTable(name) {
     .then(r => { if (!r.ok) throw new Error(`data/${name}.csv (${r.status})`); return r.text(); })
     .then(t => parseCSV(t).map(o => { for (const k in o) if (NUMERIC.has(k) && o[k] !== '') o[k] = +o[k]; return o; }));
 }
+/* Sequences live in data/seq/<chunk>.tsv so that pages fetch only what they show */
+const _seq = {};
+function loadChunk(c) {
+  return _seq[c] ??= fetch(`data/seq/${c}.tsv`, { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error(`data/seq/${c}.tsv (${r.status})`); return r.text(); })
+    .then(t => new Map(t.trimEnd().split('\n').map(l => l.split('\t'))));
+}
+/** Fill t.sequence for the given transcript records */
+async function withSeq(trs) {
+  const chunks = [...new Set(trs.filter(t => t && t.sequence == null).map(t => t.chunk))];
+  for (let i = 0; i < chunks.length; i += 6) await Promise.all(chunks.slice(i, i + 6).map(loadChunk));
+  for (const t of trs) if (t && t.sequence == null) t.sequence = (await _seq[t.chunk]).get(t.transcript_id) || '';
+  return trs;
+}
 /** Load several tables -> {name: rows}; also builds lookup maps */
 async function DB(...names) {
   const out = {};
-  const res = await Promise.all(names.map(loadTable));
+  const res = await Promise.all(names.map(n => loadTable(n === 'transcripts' ? 'transcripts_index' : n)));
   names.forEach((n, i) => out[n] = res[i]);
   if (out.transcripts) out.trById = new Map(out.transcripts.map(t => [t.transcript_id, t]));
   if (out.ssr) out.ssrById = new Map(out.ssr.map(s => [s.ssr_id, s]));

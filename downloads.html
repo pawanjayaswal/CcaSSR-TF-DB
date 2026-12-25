@@ -41,8 +41,8 @@ DB('transcripts', 'ssr', 'primers', 'tf', 'go_terms').then(db => {
     row('CSV', 'Perfect SSRs only', `${fmt(perf.length)} uninterrupted repeats`, act('perfect')) +
     row('CSV', 'SSR primer pairs', `${fmt(db.primers.length)} primer pairs (Tm, GC %, product size)`, file('data/primers.csv')) +
     row('FASTA', 'SSR with 100 bp flanks', 'For re-designing primers with your own settings', act('flank'));
-  $('#d2').innerHTML = row('FASTA', 'SSR/TF-bearing transcripts', `${fmt(db.transcripts.length)} nucleotide sequences`, act('fasta')) +
-    row('CSV', 'Transcripts with annotation', 'Sequence, BLASTx description, Pfam and EC', file('data/transcripts.csv')) +
+  $('#d2').innerHTML = row('FASTA', 'All transcripts', `${fmt(db.transcripts.length)} nucleotide sequences`, act('fasta')) +
+    row('CSV', 'Transcripts with annotation', 'Sequence, BLASTx accession, protein name and EC (62 MB)', file('data/transcripts.csv')) +
     row('CSV', 'Gene Ontology annotation', `${fmt(db.go_terms.length)} transcript–GO assignments`, file('data/go_terms.csv')) +
     row('CSV', 'Transcription factor table', `${fmt(db.tf.length)} TFs with best BLASTx hit`, file('data/tf.csv'));
   $('#d3').innerHTML = table(countBy(db.ssr, 'ssr_type'), [['SSR type', r => r[0] + '-nucleotide'], ['Count', r => r[1], 'num'],
@@ -50,16 +50,16 @@ DB('transcripts', 'ssr', 'primers', 'tf', 'go_terms').then(db => {
   $('#d4').innerHTML = table(countBy(db.tf, 'family'), [['TF family', r => `<b>${esc(r[0])}</b>`], ['Count', r => r[1], 'num'],
     ['FASTA', r => `<a class="btn btn-outline btn-sm" href="#" data-act="tffa" data-k="${esc(r[0])}">FASTA</a>`],
     ['CSV', r => `<a class="btn btn-outline btn-sm" href="#" data-act="tfcsv" data-k="${esc(r[0])}">CSV</a>`]], { paged: false });
-  document.body.addEventListener('click', e => {
+  document.body.addEventListener('click', async e => {
     const b = e.target.closest('[data-act]'); if (!b) return; e.preventDefault(); const k = b.dataset.k;
     const tfCols = ['tf_id', 'transcript_id', 'family', 'best_hit', 'hit_species', 'evalue', 'identity', 'length'];
     ({
       perfect: () => saveCSV('Ccaesia_perfect_SSR.csv', withAnnot(db, perf), SSR_COLS),
       type: () => saveCSV(`Ccaesia_SSR_${k}.csv`, withAnnot(db, db.ssr.filter(s => s.ssr_type === k)), SSR_COLS),
-      fasta: () => saveFASTA('Ccaesia_SSR_TF_transcripts.fasta', db.transcripts.map(t => [`${t.transcript_id} ${t.annotation}`, t.sequence])),
-      flank: () => saveFASTA('Ccaesia_SSR_flanking_100bp.fasta', db.ssr.map(s => { const sq = db.trById.get(s.transcript_id).sequence, a = Math.max(0, s.start_pos - 101);
-        return [`${s.ssr_id} ${s.motif_repeat} flank100`, sq.slice(a, s.end_pos + 100)]; })),
-      tffa: () => saveFASTA(`Ccaesia_TF_${k.replace(/\W/g, '_')}.fasta`, db.tf.filter(t => t.family === k).map(t => [`${t.tf_id}|${t.transcript_id}|${t.family}|${t.best_hit}`, db.trById.get(t.transcript_id)?.sequence || ''])),
+      fasta: async () => saveFASTA('Ccaesia_transcripts.fasta', (await withSeq(db.transcripts)).map(t => [`${t.transcript_id} ${t.annotation}`, t.sequence])),
+      flank: async () => { await withSeq(db.ssr.map(s => db.trById.get(s.transcript_id))); saveFASTA('Ccaesia_SSR_flanking_100bp.fasta', db.ssr.map(s => { const sq = db.trById.get(s.transcript_id).sequence, a = Math.max(0, s.start_pos - 101);
+        return [`${s.ssr_id} ${s.motif_repeat} flank100`, sq.slice(a, s.end_pos + 100)]; })); },
+      tffa: async () => { const m = db.tf.filter(t => t.family === k); await withSeq(m.map(t => db.trById.get(t.transcript_id))); saveFASTA(`Ccaesia_TF_${k.replace(/\W/g, '_')}.fasta`, m.map(t => [`${t.tf_id}|${t.transcript_id}|${t.family}|${t.best_hit}`, db.trById.get(t.transcript_id)?.sequence || ''])); },
       tfcsv: () => saveCSV(`Ccaesia_TF_${k.replace(/\W/g, '_')}.csv`, db.tf.filter(t => t.family === k), tfCols),
     })[b.dataset.act]?.();
   });

@@ -21,10 +21,11 @@
 <script>
 layout('db');
 const id = P('id'); $('#crumb').textContent = id; loading($('#out'));
-DB('transcripts', 'ssr', 'primers').then(db => {
+DB('transcripts', 'ssr', 'primers').then(async db => {
   const s = db.ssrById.get(id);
   if (!s) { $('#out').innerHTML = `<h1>SSR not found</h1><div class="alert err">No SSR with ID <b>${esc(id)}</b>. <a href="ssr_search.html">Back to search</a>.</div>`; return; }
   const t = db.trById.get(s.transcript_id), pr = db.primers.filter(p => p.ssr_id === id).sort((a, b) => a.pair_no - b.pair_no);
+  await withSeq([t]);
   document.title = id + ' | CcaesiaDB';
   $('#out').innerHTML = `<h1>SSR marker <span class="mono">${esc(id)}</span></h1>
   <div class="grid g2">

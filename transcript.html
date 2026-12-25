@@ -21,9 +21,10 @@
 <script>
 layout('db');
 const id = P('id'); $('#crumb').textContent = id; loading($('#out'));
-DB('transcripts', 'ssr', 'go_terms', 'tf').then(db => {
+DB('transcripts', 'ssr', 'go_terms', 'tf').then(async db => {
   const t = db.trById.get(id);
   if (!t) { $('#out').innerHTML = `<h1>Transcript not found</h1><div class="alert err">No transcript with ID <b>${esc(id)}</b>.</div>`; return; }
+  await withSeq([t]);
   document.title = id + ' | CcaesiaDB';
   const ssrs = db.ssr.filter(s => s.transcript_id === id).sort((a, b) => a.start_pos - b.start_pos);
   const gos = db.go_terms.filter(g => g.transcript_id === id), tf = db.tf.find(x => x.transcript_id === id), first = ssrs[0];
@@ -31,7 +32,7 @@ DB('transcripts', 'ssr', 'go_terms', 'tf').then(db => {
   <div class="grid g2">
     <div class="card"><div class="card-h">Functional annotation</div><table class="kv">
       <tr><th>Transcript ID</th><td class="mono">${esc(id)}</td></tr><tr><th>Description (BLASTx)</th><td>${esc(t.annotation)}</td></tr>
-      <tr><th>Pfam domain</th><td>${esc(t.pfam)}</td></tr><tr><th>EC number</th><td>${esc(t.ec_number)}</td></tr>
+      <tr><th>EC number</th><td>${esc(t.ec_number)}</td></tr>
       <tr><th>Length</th><td>${fmt(t.length)} bp</td></tr><tr><th>GC content</th><td>${t.gc_content} %</td></tr>
       ${tf ? `<tr><th>Transcription factor</th><td><a href="tf.html?family=${enc(tf.family)}"><span class="badge">${esc(tf.family)}</span></a> <span class="mono">${esc(tf.tf_id)}</span></td></tr>` : ''}</table></div>
     <div class="card"><div class="card-h">Gene Ontology</div>${gos.length ? table(gos, [

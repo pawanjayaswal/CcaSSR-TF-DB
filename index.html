@@ -35,7 +35,7 @@
 <section class="grid g4" id="stats" style="margin-bottom:24px"></section>
 <section class="grid g3" style="margin-bottom:24px">
   <a class="tile" href="ssr_search.html"><div class="ic">SSR</div><h3>SSR Search</h3><p>Search by SSR ID, repeat type, motif, annotation keyword, or motif + repeat number.</p></a>
-  <a class="tile" href="primer_search.html"><div class="ic">5′3′</div><h3>Primer Search</h3><p>Three Primer3-designed pairs per marker with Tm, GC% and expected product size.</p></a>
+  <a class="tile" href="primer_search.html"><div class="ic">5′3′</div><h3>Primer Search</h3><p>Five Primer3-designed pairs per marker with Tm, GC% and expected product size.</p></a>
   <a class="tile" href="tf.html"><div class="ic">TF</div><h3>Transcription Factors</h3><p>Browse MYB, bHLH, WRKY, NAC, AP2/ERF, bZIP and more, with best BLAST hit.</p></a>
   <a class="tile" href="go_search.html"><div class="ic">GO</div><h3>GO Search</h3><p>Find transcripts by GO ID or keyword across BP, MF and CC classes.</p></a>
   <a class="tile" href="blast.html"><div class="ic">≈</div><h3>BLAST</h3><p>Compare your nucleotide sequence against <i>C. caesia</i> transcripts.</p></a>
@@ -52,7 +52,7 @@
   <ol class="steps">
     <li><b>RNA-Seq &amp; assembly</b>: Illumina paired-end reads, quality-filtered (Trimmomatic) and <i>de novo</i> assembled (Trinity); redundancy removed (CD-HIT-EST).</li>
     <li><b>SSR mining</b>: MISA with thresholds mono ≥10, di ≥6, tri–hexa ≥5 repeats; compound SSRs defined by ≤100 bp interruption.</li>
-    <li><b>Primer design</b>: Primer3 (18–24 nt, Tm 55–65 °C, GC 40–60%, product 100–300 bp); three pairs per SSR.</li>
+    <li><b>Primer design</b>: Primer3 (18–24 nt, Tm 55–65 °C, GC 40–60%, product 100–300 bp); five pairs per SSR.</li>
     <li><b>Transcription factors</b>: iTAK / PlantTFDB family assignment with BLASTx confirmation.</li>
     <li><b>Annotation</b>: BLASTx (NR, Swiss-Prot), Pfam domains, EC numbers and Gene Ontology (Blast2GO).</li>
     <li><b>Database</b>: data kept as CSV in this GitHub repository; searched in the browser on GitHub Pages, or loaded into MySQL with the PHP version.</li>
@@ -64,8 +64,8 @@
 layout('about');
 DB('transcripts', 'ssr', 'primers', 'tf').then(db => {
   const perf = db.ssr.filter(s => s.is_perfect === 1).length, fam = new Set(db.tf.map(t => t.family)).size;
-  $('#stats').innerHTML = [[db.transcripts.length, 'SSR / TF-bearing transcripts'], [db.ssr.length, `SSR markers (${fmt(perf)} perfect)`],
-    [db.primers.length, 'Primer pairs (3 per SSR)'], [db.tf.length, `Transcription factors in ${fam} families`]]
+  $('#stats').innerHTML = [[db.transcripts.length, 'Transcripts'], [db.ssr.length, `SSR markers (${fmt(perf)} perfect)`],
+    [db.primers.length, 'Primer pairs (5 per SSR)'], [db.tf.length, `Transcription factors in ${fam} families`]]
     .map(([n, l]) => `<div class="stat"><b>${fmt(n)}</b><span>${l}</span></div>`).join('');
   $('#typebars').innerHTML = bars(countBy(db.ssr, s => s.ssr_type + '-nucleotide'), 150);
 }).catch(e => fail($('#stats'), e));
