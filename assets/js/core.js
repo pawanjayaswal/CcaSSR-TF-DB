@@ -1,11 +1,11 @@
 /* =====================================================================
- * CcaesiaDB static engine (GitHub Pages)
+ * CcaSSR-TF-DB static engine (GitHub Pages)
  * Loads data/*.csv in the browser and provides layout, search helpers,
  * pagination and CSV/FASTA export. No server or database needed.
  * ===================================================================== */
 const SITE = {
-  name: 'CcaesiaDB',
-  title: 'Curcuma caesia Transcriptome SSR & Transcription Factor Database',
+  name: 'CcaSSR-TF-DB',
+  title: 'SSR & Transcription Factor Database of Black Turmeric (Curcuma caesia)',
   repo: 'https://github.com/pawanjayaswal/CcaSSR-TF-DB',
   pages: 'https://pawanjayaswal.github.io/CcaSSR-TF-DB/',
   email: 'ccaesiadb@example.org',          // change to the real contact e-mail
@@ -91,8 +91,8 @@ function layout(active) {
 <span class="hide-sm"><a href="${SITE.repo}" target="_blank" rel="noopener" style="color:#cfe2ff">&#9733; GitHub repository</a></span></div></div>
 <header class="masthead"><div class="wrap mast-inner">
   <a class="brand" href="index.html">
-    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fff"/><path d="M20 10c10 8 14 14 0 22s-10 14 0 22M44 10c-10 8-14 14 0 22s10 14 0 22" stroke="#0b4fa8" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M24 18h16M22 26h20M22 38h20M24 46h16" stroke="#5aa9ff" stroke-width="2.6" stroke-linecap="round"/></svg>
-    <span><strong>${SITE.name}</strong><em>${SITE.title}</em></span></a>
+    <img class="logo" src="assets/img/logo-icon.png" alt="" width="68" height="68">
+    <span><strong>CcaSSR-TF-<span class="gold">DB</span></strong><em>SSR &amp; Transcription Factor Database of Black Turmeric (<i>Curcuma caesia</i>)</em></span></a>
   <form class="quick" action="search.html" method="get" role="search">
     <input type="search" name="q" placeholder="Quick search: ID, motif or keyword (e.g. MYB, AG, curcumin)" value="${esc(P('q'))}">
     <button type="submit">Search</button></form>

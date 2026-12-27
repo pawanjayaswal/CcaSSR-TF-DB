@@ -26,7 +26,8 @@ code,pre,.mono{font-family:var(--mono);font-size:.86rem}
 .mast-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px}
 .brand{display:flex;align-items:center;gap:14px;color:#fff}
 .brand:hover{text-decoration:none}
-.logo{width:56px;height:56px;flex:none}
+.logo{width:68px;height:68px;flex:none;background:#fff;border-radius:14px}
+.brand .gold{color:#ffc94d}
 .brand strong{display:block;font-family:Merriweather,serif;font-size:1.55rem;letter-spacing:.3px}
 .brand em{display:block;font-style:normal;font-size:.92rem;color:#d6e8ff;max-width:520px}
 .quick{display:flex;background:#fff;border-radius:999px;overflow:hidden;min-width:360px;box-shadow:0 2px 8px rgba(0,0,0,.15)}

@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SSR Details | CcaesiaDB</title>
-<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<title>SSR Details | CcaSSR-TF-DB</title>
+<meta name="description" content="SSR & Transcription Factor Database of Black Turmeric (Curcuma caesia): SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261227b">
 </head>
 <body>
 <div id="site-header"></div>
@@ -17,7 +18,7 @@
 <div id="out"></div>
 </main>
 <div id="site-footer"></div>
-<script src="assets/js/core.js?v=20261227"></script>
+<script src="assets/js/core.js?v=20261227b"></script>
 <script>
 layout('db');
 const id = P('id'); $('#crumb').textContent = id; loading($('#out'));
@@ -26,7 +27,7 @@ DB('transcripts', 'ssr', 'primers').then(async db => {
   if (!s) { $('#out').innerHTML = `<h1>SSR not found</h1><div class="alert err">No SSR with ID <b>${esc(id)}</b>. <a href="ssr_search.html">Back to search</a>.</div>`; return; }
   const t = db.trById.get(s.transcript_id), pr = db.primers.filter(p => p.ssr_id === id).sort((a, b) => a.pair_no - b.pair_no);
   await withSeq([t]);
-  document.title = id + ' | CcaesiaDB';
+  document.title = id + ' | CcaSSR-TF-DB';
   $('#out').innerHTML = `<h1>SSR marker <span class="mono">${esc(id)}</span></h1>
   <div class="grid g2">
     <div class="card"><div class="card-h">SSR information</div><table class="kv">

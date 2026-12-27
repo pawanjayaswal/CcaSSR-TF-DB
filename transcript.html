@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Transcript Annotation | CcaesiaDB</title>
-<meta name="description" content="Curcuma caesia Transcriptome SSR & Transcription Factor Database: SSR markers, primers, transcription factors and GO annotation.">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<title>Transcript Annotation | CcaSSR-TF-DB</title>
+<meta name="description" content="SSR & Transcription Factor Database of Black Turmeric (Curcuma caesia): SSR markers, primers, transcription factors and GO annotation.">
+<link rel="icon" href="assets/img/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261227b">
 </head>
 <body>
 <div id="site-header"></div>
@@ -17,7 +18,7 @@
 <div id="out"></div>
 </main>
 <div id="site-footer"></div>
-<script src="assets/js/core.js?v=20261227"></script>
+<script src="assets/js/core.js?v=20261227b"></script>
 <script>
 layout('db');
 const id = P('id'); $('#crumb').textContent = id; loading($('#out'));
@@ -25,7 +26,7 @@ DB('transcripts', 'ssr', 'go_terms', 'tf').then(async db => {
   const t = db.trById.get(id);
   if (!t) { $('#out').innerHTML = `<h1>Transcript not found</h1><div class="alert err">No transcript with ID <b>${esc(id)}</b>.</div>`; return; }
   await withSeq([t]);
-  document.title = id + ' | CcaesiaDB';
+  document.title = id + ' | CcaSSR-TF-DB';
   const ssrs = db.ssr.filter(s => s.transcript_id === id).sort((a, b) => a.start_pos - b.start_pos);
   const gos = db.go_terms.filter(g => g.transcript_id === id), tf = db.tf.find(x => x.transcript_id === id), first = ssrs[0];
   $('#out').innerHTML = `<h1>Annotation of <span class="mono">${esc(id)}</span></h1>

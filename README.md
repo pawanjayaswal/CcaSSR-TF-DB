@@ -1,6 +1,8 @@
+<p align="center"><img src="assets/img/logo.png" alt="CcaSSR-TF-DB logo" width="420"></p>
+
 # CcaSSR-TF-DB
 
-## CcaesiaDB: *Curcuma caesia* Transcriptome SSR & Transcription Factor Database
+## SSR & Transcription Factor Database of Black Turmeric (*Curcuma caesia*)
 
 [![Website](https://img.shields.io/badge/Website-GitHub%20Pages-0b4fa8)](https://pawanjayaswal.github.io/CcaSSR-TF-DB/)
 [![Data](https://img.shields.io/badge/Data-CSV-1565c0)](data/)
@@ -128,7 +130,7 @@ Zero-setup PHP demo without MySQL:
 * Colours: CSS variables at the top of `assets/css/style.css`.
 
 ### Citation
-[Authors] (2026). CcaesiaDB: a transcriptome-derived SSR marker and transcription factor database of
+[Authors] (2026). CcaSSR-TF-DB: a transcriptome-derived SSR marker and transcription factor database of
 *Curcuma caesia* Roxb. *[Journal]*, [Volume]: [Pages]. DOI: [xx.xxxx/xxxxx]
 
 Home-page photo © thinkinglaymen.org.in.
